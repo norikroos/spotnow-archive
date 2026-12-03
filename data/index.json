@@ -1,5 +1,5 @@
 {
- "count": 19,
+ "count": 28,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -18,6 +18,14 @@
    "clips": 1
   },
   {
+   "slug": "2026-03-03-total-lunar-eclipse",
+   "date": "2026-03-03",
+   "title": "ひな祭りの夜に皆既月食",
+   "category": "eclipse",
+   "share": "ひな祭りの夜、月が赤銅色に。2026年3月3日の皆既月食を北海道から。",
+   "clips": 2
+  },
+  {
    "slug": "2026-02-03-diamond-fuji-skytree",
    "date": "2026-02-03",
    "title": "スカイツリーと重なるダイヤモンド富士",
@@ -34,11 +42,27 @@
    "clips": 3
   },
   {
+   "slug": "2025-12-14-geminids",
+   "date": "2025-12-14",
+   "title": "ふたご座流星群、好条件の極大夜",
+   "category": "meteor",
+   "share": "1分ごとに増えていく流星カウンター。2025年12月14日、ふたご座流星群の極大夜。",
+   "clips": 1
+  },
+  {
    "slug": "2025-11-28-ueno-ginkgo",
    "date": "2025-11-28",
    "title": "上野公園のイチョウが黄金色に",
    "category": "other",
    "share": "西郷さんの隣で、イチョウが黄金色に。2025年秋の上野公園。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-11-12-aurora-hokkaido",
+   "date": "2025-11-12",
+   "title": "雲間に赤いオーロラ、北海道で",
+   "category": "aurora",
+   "share": "雲が切れると空が赤い。2025年11月12日、名寄の天文台がとらえた低緯度オーロラ。",
    "clips": 1
   },
   {
@@ -50,12 +74,28 @@
    "clips": 2
   },
   {
+   "slug": "2025-09-08-total-lunar-eclipse",
+   "date": "2025-09-08",
+   "title": "3年ぶりの皆既月食",
+   "category": "eclipse",
+   "share": "2025年9月8日未明、満月が赤銅色に。富士山の上に浮かんだ赤い月をもう一度。",
+   "clips": 3
+  },
+  {
    "slug": "2025-02-12-kasagumo-tsurushigumo",
    "date": "2025-02-12",
    "title": "富士山に笠雲とつるし雲",
    "category": "fuji",
    "share": "富士山が帽子をかぶった日。2025年2月12日、笠雲とつるし雲は天気が崩れる合図。",
    "clips": 1
+  },
+  {
+   "slug": "2025-01-01-aurora-rikubetsu",
+   "date": "2025-01-01",
+   "title": "元日の夜、陸別に赤いオーロラ",
+   "category": "aurora",
+   "share": "2025年の始まりは赤いオーロラ。元日の夜、北海道陸別町の空に光の柱。",
+   "clips": 2
   },
   {
    "slug": "2025-01-01-first-sunrise",
@@ -79,6 +119,30 @@
    "title": "山中湖でダイヤモンド富士",
    "category": "diamond-fuji",
    "share": "夕日が富士山頂にすっと吸い込まれる瞬間。2024年12月9日、山中湖・花の都公園から。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-12-08-saturn-occultation",
+   "date": "2024-12-08",
+   "title": "月が土星を隠す「土星食」",
+   "category": "other",
+   "share": "月の縁から土星が顔を出した。2024年12月8日の土星食を国立天文台の中継で。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-10-16-comet-tsuchinshan-atlas",
+   "date": "2024-10-16",
+   "title": "紫金山・アトラス彗星が夕空に長い尾",
+   "category": "comet",
+   "share": "夕方の空にほうき星。2024年10月の紫金山・アトラス彗星を名寄の天文台から。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-10-11-aurora-hokkaido",
+   "date": "2024-10-11",
+   "title": "明け方の北海道に再び赤いオーロラ",
+   "category": "aurora",
+   "share": "夜明け前の名寄、雲のすき間が赤く光った。2024年10月11日の低緯度オーロラ。",
    "clips": 1
   },
   {
@@ -151,6 +215,14 @@
    "title": "富士山が初冠雪（2023年）",
    "category": "fuji",
    "share": "2023年10月5日、富士山の初冠雪。山頂だけ白くなった最初の雪化粧を富士五湖のカメラで。",
+   "clips": 1
+  },
+  {
+   "slug": "2023-04-20-partial-solar-eclipse",
+   "date": "2023-04-20",
+   "title": "南の島で部分日食",
+   "category": "eclipse",
+   "share": "2023年4月20日、石垣島の太陽が欠けた。国立天文台の中継で見る部分日食。",
    "clips": 1
   }
  ]

@@ -1,0 +1,28 @@
+{
+ "slug": "2024-10-11-aurora-hokkaido",
+ "date": "2024-10-11",
+ "title": "明け方の北海道に再び赤いオーロラ",
+ "category": "aurora",
+ "summary": "太陽フレアに伴う磁気嵐で、10月11日の明け方に北海道を中心に低緯度オーロラが観測された。報告は北海道以外からも届き、最も南では兵庫県から写真が寄せられた。5月に続き、この年2度目の大きな出現になった。",
+ "sources": [
+  "https://weathernews.jp/news/202410/110095/",
+  "https://www.hokkaido-np.co.jp/movies/detail/6363101644112/"
+ ],
+ "clips": [
+  {
+   "videoId": "7w4AWoTdQeg",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブ】低緯度オーロラ出現/北海道名寄市ライブカメラ/太陽フレア発生 2024年10月10日(木)",
+   "t": 32580,
+   "url": "https://www.youtube.com/watch?v=7w4AWoTdQeg&t=32580s",
+   "what": "午前4時ごろ。雲のすき間から地平線の上が濃い赤に光り、9:20ごろまで赤い帯が続く",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 152165,
+   "camera": "なよろ市立天文台きたすばるの高感度カメラ（北海道名寄市）",
+   "lat": 44.35,
+   "lng": 142.48
+  }
+ ],
+ "share": "夜明け前の名寄、雲のすき間が赤く光った。2024年10月11日の低緯度オーロラ。"
+}

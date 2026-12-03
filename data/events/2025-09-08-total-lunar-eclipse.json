@@ -1,0 +1,53 @@
+{
+ "slug": "2025-09-08-total-lunar-eclipse",
+ "date": "2025-09-08",
+ "title": "3年ぶりの皆既月食",
+ "category": "eclipse",
+ "summary": "9月8日未明、日本全国で約3年ぶりの皆既月食が起きた。皆既は2時30分ごろから3時53分ごろまでと長く、満月が赤銅色に変わった。",
+ "sources": [
+  "https://weathernews.jp/news/202509/060166/",
+  "https://weathernews.jp/news/202509/080076/"
+ ],
+ "clips": [
+  {
+   "videoId": "NwTUnrIJVPg",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【天体ライブ】皆既月食2025  ライブカメラ 日本で3年ぶりの皆既月食 富士山より生中継／Total lunar eclipse／2025年9月8日(月)1:",
+   "t": 9360,
+   "url": "https://www.youtube.com/watch?v=NwTUnrIJVPg&t=9360s",
+   "what": "食の最大ごろ。月全体が赤茶色に染まっている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 163091,
+   "camera": "ホテルマウント富士からの望遠カメラ（山梨県山中湖村）",
+   "lat": 35.41,
+   "lng": 138.87
+  },
+  {
+   "videoId": "NwTUnrIJVPg",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【天体ライブ】皆既月食2025  ライブカメラ 日本で3年ぶりの皆既月食 富士山より生中継／Total lunar eclipse／2025年9月8日(月)1:",
+   "t": 10730,
+   "url": "https://www.youtube.com/watch?v=NwTUnrIJVPg&t=10730s",
+   "what": "引きの画角。暗い富士山の稜線と登山道の明かりの上に、赤い月が小さく浮かぶ",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 163091,
+   "camera": "ホテルマウント富士からの広角カメラ（山梨県山中湖村）",
+   "lat": 35.41,
+   "lng": 138.87
+  },
+  {
+   "videoId": "MZfvNrK_T8Q",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【天体ライブ】皆既月食2025 日本で3年ぶりの皆既月食／Total lunar eclipse／2025年9月8日(月)未明",
+   "t": 6880,
+   "url": "https://www.youtube.com/watch?v=MZfvNrK_T8Q&t=6880s",
+   "what": "3時11分ごろ、食の最大。画面いっぱいに赤銅色の月（解説つきの番組）",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 667857
+  }
+ ],
+ "share": "2025年9月8日未明、満月が赤銅色に。富士山の上に浮かんだ赤い月をもう一度。"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "2025-11-12-aurora-hokkaido",
+ "date": "2025-11-12",
+ "title": "雲間に赤いオーロラ、北海道で",
+ "category": "aurora",
+ "summary": "太陽フレアとCMEによる磁気嵐で、11月12日夜に北海道を中心に低緯度オーロラが写った。肉眼では難しく、カメラで赤い空が写ったという報告が多かった。最も南では青森県でも写真に写っていた。",
+ "sources": [
+  "https://weathernews.jp/news/202511/120256/",
+  "https://www.hokkaido-np.co.jp/movies/detail/6385041071112/"
+ ],
+ "clips": [
+  {
+   "videoId": "DniR5-cIA0g",
+   "channel": "kitasubaru",
+   "videoTitle": "【Live】2025年11月12日 低緯度オーロラ",
+   "t": 13500,
+   "url": "https://www.youtube.com/watch?v=DniR5-cIA0g&t=13500s",
+   "what": "20時16分ごろ。雲の切れ間から、森の上に赤い光の帯が見える。3:10ごろから雲の間に赤みが出はじめる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 22983,
+   "camera": "なよろ市立天文台きたすばる（北海道名寄市）",
+   "lat": 44.35,
+   "lng": 142.48
+  }
+ ],
+ "share": "雲が切れると空が赤い。2025年11月12日、名寄の天文台がとらえた低緯度オーロラ。"
+}

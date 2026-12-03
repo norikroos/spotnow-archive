@@ -1,0 +1,27 @@
+{
+ "slug": "2024-12-08-saturn-occultation",
+ "date": "2024-12-08",
+ "title": "月が土星を隠す「土星食」",
+ "category": "other",
+ "summary": "12月8日の夕方、日本列島の南東側で月が土星を隠す土星食が起きた。東京では18時20分ごろに土星が月に隠れ、19時ごろに反対側から出てきた。",
+ "sources": [
+  "https://www.nao.ac.jp/astro/sky/2024/12-topics02.html"
+ ],
+ "clips": [
+  {
+   "videoId": "_I8K0yhlI8E",
+   "channel": "国立天文台 (NAOJ)",
+   "videoTitle": "【ライブ配信】土星食（2024年12月8日）〜土星食を見てみませんか？",
+   "t": 6350,
+   "url": "https://www.youtube.com/watch?v=_I8K0yhlI8E&t=6350s",
+   "what": "19時1分ごろ。月の縁のすぐ外に、出てきたばかりの土星が光っている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 60541,
+   "camera": "国立天文台 三鷹キャンパスの望遠鏡（東京都三鷹市）",
+   "lat": 35.68,
+   "lng": 139.54
+  }
+ ],
+ "share": "月の縁から土星が顔を出した。2024年12月8日の土星食を国立天文台の中継で。"
+}

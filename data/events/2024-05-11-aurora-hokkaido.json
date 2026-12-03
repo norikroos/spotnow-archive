@@ -1,14 +1,45 @@
 {
-  "slug": "2024-05-11-aurora-hokkaido",
-  "date": "2024-05-11",
-  "title": "北海道で低緯度オーロラ",
-  "category": "aurora",
-  "summary": "大規模な太陽フレアに伴う磁気嵐で、北海道をはじめ国内の各地で赤いオーロラが観測された。名寄市立天文台の高感度カメラには、夜に2度、空が赤く染まる様子が映った。",
-  "sources": ["https://www.youtube.com/watch?v=jpsZJLEfsr0"],
-  "clips": [
-    {"videoId": "jpsZJLEfsr0", "channel": "ウェザーニュース", "videoTitle": "【北海道でオーロラ】 低緯度オーロラ出現　北海道名寄市ライブカメラ　2024年5月11日(土) ※アーカイブ", "t": 2340, "url": "https://www.youtube.com/watch?v=jpsZJLEfsr0&t=2340s", "what": "木々の向こうの空が赤く染まる（1度目のピーク）", "verified": "storyboard", "wasLive": true, "views": 1373074, "camera": "名寄市立天文台の高感度カメラ（北海道名寄市）", "lat": 44.37, "lng": 142.48},
-    {"videoId": "jpsZJLEfsr0", "channel": "ウェザーニュース", "videoTitle": "同上", "t": 12960, "url": "https://www.youtube.com/watch?v=jpsZJLEfsr0&t=12960s", "what": "2度目のピーク。地平線近くが強く赤く光る", "verified": "storyboard", "wasLive": true, "views": 1373074, "camera": "名寄市立天文台の高感度カメラ（北海道名寄市）", "lat": 44.37, "lng": 142.48}
-  ],
-  "share": "2024年5月11日、北海道名寄市のライブカメラに映った赤いオーロラ",
-  "posted": {"bluesky": "https://bsky.app/profile/spotnow.bsky.social/post/3n3q5yizo552f", "x": "https://x.com/spotnow_live/status/2128306019956908052"}
+ "slug": "2024-05-11-aurora-hokkaido",
+ "date": "2024-05-11",
+ "title": "北海道で低緯度オーロラ",
+ "category": "aurora",
+ "summary": "大規模な太陽フレアに伴う磁気嵐で、北海道をはじめ国内の各地で赤いオーロラが観測された。名寄市立天文台の高感度カメラには、夜に2度、空が赤く染まる様子が映った。",
+ "sources": [
+  "https://www.youtube.com/watch?v=jpsZJLEfsr0"
+ ],
+ "clips": [
+  {
+   "videoId": "jpsZJLEfsr0",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【北海道でオーロラ】 低緯度オーロラ出現　北海道名寄市ライブカメラ　2024年5月11日(土) ※アーカイブ",
+   "t": 2340,
+   "url": "https://www.youtube.com/watch?v=jpsZJLEfsr0&t=2340s",
+   "what": "木々の向こうの空が赤く染まる（1度目のピーク）",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 1373074,
+   "camera": "名寄市立天文台の高感度カメラ（北海道名寄市）",
+   "lat": 44.37,
+   "lng": 142.48
+  },
+  {
+   "videoId": "jpsZJLEfsr0",
+   "channel": "ウェザーニュース",
+   "videoTitle": "同上",
+   "t": 12960,
+   "url": "https://www.youtube.com/watch?v=jpsZJLEfsr0&t=12960s",
+   "what": "2度目のピーク。地平線近くが強く赤く光る",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 1373074,
+   "camera": "名寄市立天文台の高感度カメラ（北海道名寄市）",
+   "lat": 44.37,
+   "lng": 142.48
+  }
+ ],
+ "share": "2024年5月11日、北海道名寄市のライブカメラに映った赤いオーロラ",
+ "posted": {
+  "bluesky": "https://bsky.app/profile/spotnow.bsky.social/post/3n3q5yizo552f",
+  "x": "https://x.com/spotnow_live/status/2128306019956908052"
+ }
 }

@@ -7,6 +7,7 @@ for f in sys.argv[1:]:
     for e in json.load(open(f)):
         p=os.path.join(D,e['slug']+'.json')
         if os.path.exists(p):
-            cur=json.load(open(p));seen={(c['videoId'],c.get('t')) for c in cur['clips']}
-            cur['clips']+= [c for c in e.get('clips',[]) if (c['videoId'],c.get('t')) not in seen];e=cur
+            cur=json.load(open(p))
+            near=lambda c:any(c['videoId']==d['videoId'] and abs((c.get('t') or 0)-(d.get('t') or 0))<180 for d in cur['clips'])
+            cur['clips']+= [c for c in e.get('clips',[]) if not near(c)];e=cur
         json.dump(e,open(p,'w'),ensure_ascii=False,indent=1);print('+',e['slug'])

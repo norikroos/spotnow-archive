@@ -1,0 +1,29 @@
+{
+ "slug": "2024-10-16-comet-tsuchinshan-atlas",
+ "date": "2024-10-16",
+ "title": "紫金山・アトラス彗星が夕空に長い尾",
+ "category": "comet",
+ "summary": "2024年10月、紫金山・アトラス彗星が日没後の西の低い空に現れ、肉眼でも見えたという報告が相次いだ。13日に地球へ最接近した後も、空が暗くなる時間帯に尾を引く姿が観察された。",
+ "sources": [
+  "https://weathernews.jp/news/202410/140075/",
+  "https://weathernews.jp/news/202410/080155/",
+  "https://dc.watch.impress.co.jp/img/dcw/docs/1629/127/html/50_o.jpg.html"
+ ],
+ "clips": [
+  {
+   "videoId": "Lrh7gclzlak",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブ】紫金山・アトラス彗星 ライブカメラ／北海道・なよろ市立天文台きたすばるより生中継 2024年10月16日(水)",
+   "t": 2600,
+   "url": "https://www.youtube.com/watch?v=Lrh7gclzlak&t=2600s",
+   "what": "薄明の青い空に、明るい頭と長く伸びる白い尾がはっきり映る。0:47以降は画角が変わり尾全体が見える",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 267204,
+   "camera": "なよろ市立天文台きたすばる（北海道名寄市）",
+   "lat": 44.35,
+   "lng": 142.48
+  }
+ ],
+ "share": "夕方の空にほうき星。2024年10月の紫金山・アトラス彗星を名寄の天文台から。"
+}

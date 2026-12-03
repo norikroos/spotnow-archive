@@ -1,0 +1,41 @@
+{
+ "slug": "2026-03-03-total-lunar-eclipse",
+ "date": "2026-03-03",
+ "title": "ひな祭りの夜に皆既月食",
+ "category": "eclipse",
+ "summary": "3月3日の夜、日本全国で皆既月食が起きた。皆既は20時4分から21時3分ごろまで。2025年9月以来、半年ぶりの皆既月食で、夕食後の時間帯に見られた。",
+ "sources": [
+  "https://www.nao.ac.jp/astro/sky/2026/03-topics02.html"
+ ],
+ "clips": [
+  {
+   "videoId": "Tx3CKpKxsSM",
+   "channel": "北海道新聞　どうしん動画ニュース",
+   "videoTitle": "皆既月食LIVE（北海道砂川市　2026.03.03）",
+   "t": 4860,
+   "url": "https://www.youtube.com/watch?v=Tx3CKpKxsSM&t=4860s",
+   "what": "皆既が始まった直後。赤銅色の月のアップ",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 172126,
+   "camera": "北海道新聞の中継カメラ（北海道砂川市）",
+   "lat": 43.49,
+   "lng": 141.9
+  },
+  {
+   "videoId": "IDyJn_k0DHU",
+   "channel": "kitasubaru",
+   "videoTitle": "【Live】2026年03月03日 皆既月食中継",
+   "t": 8930,
+   "url": "https://www.youtube.com/watch?v=IDyJn_k0DHU&t=8930s",
+   "what": "20時21分ごろ。雲が切れて、赤くなった月が姿を見せる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 82601,
+   "camera": "なよろ市立天文台きたすばる（北海道名寄市）",
+   "lat": 44.35,
+   "lng": 142.48
+  }
+ ],
+ "share": "ひな祭りの夜、月が赤銅色に。2026年3月3日の皆既月食を北海道から。"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "2023-04-20-partial-solar-eclipse",
+ "date": "2023-04-20",
+ "title": "南の島で部分日食",
+ "category": "eclipse",
+ "summary": "4月20日の午後、日本の一部地域で部分日食が起きた。この日食は世界では皆既と金環が入れ替わる珍しいものだった。石垣島では13時27分に欠けはじめ、14時14分に最大となった。",
+ "sources": [
+  "https://www.nao.ac.jp/astro/sky/2023/04-topics02.html"
+ ],
+ "clips": [
+  {
+   "videoId": "sH-zrpndKkQ",
+   "channel": "国立天文台 (NAOJ)",
+   "videoTitle": "【ライブ配信】石垣島天文台から部分日食を見よう！（2023年4月20日）",
+   "t": 5693,
+   "url": "https://www.youtube.com/watch?v=sH-zrpndKkQ&t=5693s",
+   "what": "食の最大付近。太陽の左側が大きく欠けている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 117603,
+   "camera": "国立天文台 石垣島天文台（沖縄県石垣市）",
+   "lat": 24.37,
+   "lng": 124.14
+  }
+ ],
+ "share": "2023年4月20日、石垣島の太陽が欠けた。国立天文台の中継で見る部分日食。"
+}

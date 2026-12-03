@@ -1,0 +1,41 @@
+{
+ "slug": "2025-01-01-aurora-rikubetsu",
+ "date": "2025-01-01",
+ "title": "元日の夜、陸別に赤いオーロラ",
+ "category": "aurora",
+ "summary": "2025年1月1日の夜、大きな磁気嵐のさなかに北海道陸別町で赤い低緯度オーロラが観測された。カメラには日付が変わった2日未明にかけて、地平線の上に赤い光が立ち上がる様子が残っている。",
+ "sources": [
+  "https://www.isee.nagoya-u.ac.jp/en/?p=5951"
+ ],
+ "clips": [
+  {
+   "videoId": "u889gAi49zc",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブ】低緯度オーロラが北海道で出現／銀河の森天文台より 2025年1月1日(水)→2日(木)",
+   "t": 6630,
+   "url": "https://www.youtube.com/watch?v=u889gAi49zc&t=6630s",
+   "what": "2日1時47分ごろ。地平線の上に赤い光が柱のように立ち上がる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 174639,
+   "camera": "陸別町銀河の森天文台（北海道陸別町）",
+   "lat": 43.47,
+   "lng": 143.75
+  },
+  {
+   "videoId": "u889gAi49zc",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブ】低緯度オーロラが北海道で出現／銀河の森天文台より 2025年1月1日(水)→2日(木)",
+   "t": 10010,
+   "url": "https://www.youtube.com/watch?v=u889gAi49zc&t=10010s",
+   "what": "2日2時43分ごろ。流れる雲の下で赤い光が再び濃くなる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 174639,
+   "camera": "陸別町銀河の森天文台（北海道陸別町）",
+   "lat": 43.47,
+   "lng": 143.75
+  }
+ ],
+ "share": "2025年の始まりは赤いオーロラ。元日の夜、北海道陸別町の空に光の柱。"
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "2021-10-20-aso-eruption",
+ "date": "2021-10-20",
+ "title": "阿蘇山・中岳で火砕流を伴う噴火",
+ "category": "volcano",
+ "summary": "10月20日11時43分、阿蘇山の中岳第一火口で噴火が起き、噴煙は火口縁上3500mまで上がりました。火砕流が火口から西へ1300m（速報値）流れ下り、噴火警戒レベルは2から3（入山規制）に引き上げられました。昼の草原の向こうで灰色の噴煙が膨らみ続ける様子が中継カメラに映っています。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2110/20a/asosan_20211020.pdf",
+  "https://ds.data.jma.go.jp/svd/vois/data/report/volinfo/VK20211020123300_503.html",
+  "https://www.jma.go.jp/jma/kishou/know/kazan/qvaf/20211020_aso.html"
+ ],
+ "clips": [
+  {
+   "videoId": "bVJ7WJCWYRE",
+   "channel": "TBS NEWS DIG Powered by JNN",
+   "videoTitle": "【LIVE】「熊本・阿蘇山で噴火が発生」（2021年10月20日）",
+   "t": 10,
+   "url": "https://www.youtube.com/watch?v=bVJ7WJCWYRE&t=10s",
+   "what": "噴火直後の中岳。草原の奥から灰色の噴煙がもくもくと湧き上がり、0:40〜1:00 には画面いっぱいに広がる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 679119,
+   "camera": "報道の阿蘇山中継カメラ（熊本県阿蘇市）",
+   "lat": 32.884,
+   "lng": 131.104
+  }
+ ],
+ "share": "草原の向こうで噴煙が膨らむ。2021年10月20日、阿蘇山・中岳の噴火を中継カメラで。"
+}

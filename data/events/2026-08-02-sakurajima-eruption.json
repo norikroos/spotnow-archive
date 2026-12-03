@@ -1,0 +1,28 @@
+{
+ "slug": "2026-08-02-sakurajima-eruption",
+ "date": "2026-08-02",
+ "title": "夏の夜の桜島で噴煙3000mの爆発",
+ "category": "volcano",
+ "summary": "8月2日23時34分、桜島の南岳山頂火口で爆発が起き、噴煙は火口縁上3000mまで上がりました。大きな噴石は6合目（火口から約1000m）まで飛びました。赤く光る噴石が山の斜面に広がり、その上を黒い噴煙が覆っていく様子が定点カメラに映っています。",
+ "sources": [
+  "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20260803160000_506.html",
+  "https://www.data.jma.go.jp/vois/data/report/monthly_v-act_doc/fukuoka/26m08/506_26m08.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "H_gPpbb5UIU",
+   "channel": "財宝公式チャンネル",
+   "videoTitle": "2026年8月2日 23:34 桜島 爆発的噴火 3000ｍ / Sakurajima Explosive Eruption",
+   "t": 14,
+   "url": "https://www.youtube.com/watch?v=H_gPpbb5UIU&t=14s",
+   "what": "Camera C（火口）。0:16 に火口が赤く光り、0:24〜0:38 に赤い噴石が斜面に散らばって黒い噴煙が立ちのぼる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 18061,
+   "camera": "財宝の桜島ライブカメラC（鹿児島県垂水市）",
+   "lat": 31.5,
+   "lng": 130.72
+  }
+ ],
+ "share": "夏の夜、桜島の斜面に赤い噴石が散る。2026年8月2日、噴煙3000mの爆発。"
+}

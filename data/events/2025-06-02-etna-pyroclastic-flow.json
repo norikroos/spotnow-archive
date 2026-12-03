@@ -1,0 +1,28 @@
+{
+ "slug": "2025-06-02-etna-pyroclastic-flow",
+ "date": "2025-06-02",
+ "title": "エトナ山の南東火口が崩れて火砕流",
+ "category": "volcano",
+ "summary": "6月2日、イタリア・シチリア島のエトナ山で南東火口の北側斜面の一部が崩れ、火砕流が発生しました。噴煙は高さ約6.5kmまで上がり、その後は溶岩噴泉に移りました。晴れた空の下、山の肩から灰色の雲が一気に膨らんでいく様子を麓のウェブカメラが捉えています。",
+ "sources": [
+  "https://www.cbsnews.com/news/mount-etna-volcano-erupts-italy-sicily-ash-cloud-lava-fountain-2025/",
+  "https://www.euronews.com/2025/06/03/massive-plume-of-ash-and-volcanic-material-billows-above-mount-etna-as-it-erupts-again"
+ ],
+ "clips": [
+  {
+   "videoId": "DizhMW4t6K4",
+   "channel": "Weather Italy - WS Cam",
+   "videoTitle": "Etna: Violenta Eruzione in atto - 02/06/2025",
+   "t": 6,
+   "url": "https://www.youtube.com/watch?v=DizhMW4t6K4&t=6s",
+   "what": "山頂の斜面を火砕流が下り始め、0:14〜0:30 に灰色の雲が山を覆うほど大きく膨らむ（ウェブカメラの早送り）",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 189105,
+   "camera": "Nunziata di Mascali のウェブカメラ（イタリア・シチリア島）",
+   "lat": 37.77,
+   "lng": 15.17
+  }
+ ],
+ "share": "晴れたエトナ山の肩から灰色の雲が一気に膨らむ。2025年6月2日の火砕流をウェブカメラで。"
+}

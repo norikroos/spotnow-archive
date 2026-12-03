@@ -1,0 +1,28 @@
+{
+ "slug": "2025-07-16-iceland-sundhnukur-eruption",
+ "date": "2025-07-16",
+ "title": "アイスランドで割れ目噴火、明け方の溶岩",
+ "category": "volcano",
+ "summary": "7月16日の未明、アイスランド南西部レイキャネス半島のスンドフヌークル火口列で割れ目噴火が始まりました。地震が続いたあとに割れ目が開き、溶岩が噴き出しています。山の向こうでオレンジ色の溶岩が光り、噴煙が横へ流れる様子をライブカメラが映しました。",
+ "sources": [
+  "https://www.aljazeera.com/news/2025/7/16/twelfth-volcanic-eruption-in-four-years-felt-in-iceland-near-capital",
+  "https://grapevine.is/news/2025/07/16/eruption-has-begun-on-reykjanes-peninsula/"
+ ],
+ "clips": [
+  {
+   "videoId": "6uNveI5QI44",
+   "channel": "afarTV",
+   "videoTitle": "Jul 16, 2025: New Volcanic Eruption in Grindavik, Iceland in  4K Ultra HD (Cam D)",
+   "t": 0,
+   "url": "https://www.youtube.com/watch?v=6uNveI5QI44&t=0s",
+   "what": "配信開始から約15分、山の稜線の向こうで溶岩がオレンジ色に光り、白い噴煙が右から左へ長く流れる。その後は霧で見えなくなる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 56520,
+   "camera": "afarTV のレイキャネス半島ライブカメラ（Cam D）",
+   "lat": 63.88,
+   "lng": -22.37
+  }
+ ],
+ "share": "山の向こうでオレンジの溶岩が光る。2025年7月16日、アイスランドの割れ目噴火をライブカメラで。"
+}

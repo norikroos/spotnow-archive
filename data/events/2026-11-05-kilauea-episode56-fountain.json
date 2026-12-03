@@ -1,0 +1,28 @@
+{
+ "slug": "2026-11-05-kilauea-episode56-fountain",
+ "date": "2026-11-05",
+ "title": "キラウエアの溶岩噴泉、高さ約200m",
+ "category": "volcano",
+ "summary": "11月5日（現地時間）、ハワイ島キラウエア火山の山頂で噴火エピソード56が始まり、北の火口から溶岩噴泉が約200m（660フィート）まで噴き上がりました。噴泉は12時10分から18時01分まで約6時間続きました。昼の火口に赤い溶岩の柱が立ち、夕方には流れ出た溶岩が光る様子がライブ配信に残っています。",
+ "sources": [
+  "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-episode-56-lava-fountaining-summit-kilauea",
+  "https://www.staradvertiser.com/2026/11/05/photo-gallery/kilauea-spews-660-foot-lava-fountains-in-56th-episode/"
+ ],
+ "clips": [
+  {
+   "videoId": "jl8_GnOQA84",
+   "channel": "afarTV",
+   "videoTitle": "LIVE: Kīlauea Episode 56 ERUPTING! Lava Fountains Rising | Multi-Cam (Nov 5, 2026)",
+   "t": 0,
+   "url": "https://www.youtube.com/watch?v=jl8_GnOQA84&t=0s",
+   "what": "冒頭から火口の溶岩噴泉が柱のように立つ。3:30〜4:50 に夕日で噴泉が黄金色になり、5:00 以降は暗くなった火口原で溶岩流が光る",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 44229,
+   "camera": "USGS 監視カメラなどを並べた afarTV のマルチカメラ配信（ハワイ島）",
+   "lat": 19.41,
+   "lng": -155.28
+  }
+ ],
+ "share": "火口に立つ高さ200mの溶岩の柱。2026年11月5日、キラウエアの噴火エピソード56。"
+}

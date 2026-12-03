@@ -1,0 +1,29 @@
+{
+ "slug": "2019-08-07-asama-eruption",
+ "date": "2019-08-07",
+ "title": "浅間山が4年ぶりに噴火",
+ "category": "volcano",
+ "summary": "8月7日22時08分、浅間山の山頂火口で小規模な噴火が起き、噴煙は火口縁上1800m以上まで上がりました。2015年6月以来の噴火で、気象庁は22時30分に噴火警戒レベルを1から3（入山規制）に引き上げました。夜の火口が一瞬赤く光り、黒い噴煙が立ちのぼる様子が火口カメラに残っています。",
+ "sources": [
+  "https://ds.data.jma.go.jp/svd/vois/data/report/volinfo/VK20190807234000_306.html",
+  "https://ds.data.jma.go.jp/svd/vois/data/report/volinfo/VJ20190807223000_306.html",
+  "https://www.jma.go.jp/jma/kishou/know/kazan/qvaf/20190807_asama.html"
+ ],
+ "clips": [
+  {
+   "videoId": "3rhZdWy8k1U",
+   "channel": "株式会社 まえちゃんねっと",
+   "videoTitle": "浅間山火口 Live! 2019/8/7 22:08 噴火時動画　提供：まえちゃんねっと",
+   "t": 20,
+   "url": "https://www.youtube.com/watch?v=3rhZdWy8k1U&t=20s",
+   "what": "0:22 ごろ火口の上が赤く光り、0:30 すぎから黒い噴煙が柱のように立ちのぼって画面を覆っていく",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 8092,
+   "camera": "まえちゃんねっとの浅間山火口カメラ（群馬・長野県境）",
+   "lat": 36.406,
+   "lng": 138.523
+  }
+ ],
+ "share": "夜の浅間山、火口が赤く光って黒い噴煙が立つ。2019年8月7日、4年ぶりの噴火の瞬間。"
+}

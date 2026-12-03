@@ -1,0 +1,28 @@
+{
+ "slug": "2025-11-16-sakurajima-eruption",
+ "date": "2025-11-16",
+ "title": "桜島で噴煙4400mの深夜の爆発",
+ "category": "volcano",
+ "summary": "11月16日0時57分、桜島の南岳山頂火口で爆発が起き、噴煙は火口縁上4400mまで上がりました。噴煙が4000mを超えたのは約1年1か月ぶりでした。暗い山の上で火口が光り、白く輝く噴石が山腹一面に散らばる様子を定点カメラが捉えました。",
+ "sources": [
+  "https://ds.data.jma.go.jp/svd/vois/data/report/volinfo/VK20251117160000_506.html",
+  "https://weathernews.jp/news/202511/160076/"
+ ],
+ "clips": [
+  {
+   "videoId": "vwjWHfu7enc",
+   "channel": "財宝公式チャンネル",
+   "videoTitle": "2025年11月16日 00:57 桜島 爆発的噴火 4400ｍ / Sakurajima Explosive Eruption",
+   "t": 116,
+   "url": "https://www.youtube.com/watch?v=vwjWHfu7enc&t=116s",
+   "what": "Camera C（火口）。2:00 前後に火口で閃光と噴煙が膨らみ、2:10〜2:30 に光る噴石が山腹一面に降りそそぐ。冒頭0:16 からは Camera B の遠景",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 30996,
+   "camera": "財宝の桜島ライブカメラC（鹿児島県垂水市）",
+   "lat": 31.5,
+   "lng": 130.72
+  }
+ ],
+ "share": "深夜の桜島、山腹一面に光る噴石。2025年11月16日、噴煙4400mの爆発を定点カメラで。"
+}

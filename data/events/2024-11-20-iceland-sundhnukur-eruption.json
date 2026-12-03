@@ -1,0 +1,28 @@
+{
+ "slug": "2024-11-20-iceland-sundhnukur-eruption",
+ "date": "2024-11-20",
+ "title": "アイスランドで夜の割れ目噴火、空が赤く染まる",
+ "category": "volcano",
+ "summary": "11月20日23時14分（現地時間）、アイスランド南西部スンドフヌークル火口列で割れ目噴火が始まりました。2023年12月以降この火口列で7回目の噴火です。暗い地平線から突然光が噴き出して雲が赤く染まり、続いて割れ目に沿って溶岩のカーテンが並ぶ様子がライブカメラに映っています。",
+ "sources": [
+  "https://en.vedur.is/earthquakes-and-volcanism/volcanoes/vona-notifications?nr=579",
+  "https://eu-space.europa.eu/components/earth-observation-copernicus/image-of-day/new-eruption-ongoing-iceland"
+ ],
+ "clips": [
+  {
+   "videoId": "7qaMYVO6z1g",
+   "channel": "afarTV",
+   "videoTitle": "Nov 20, 2024: The moment Iceland Volcano Erupted Again",
+   "t": 40,
+   "url": "https://www.youtube.com/watch?v=7qaMYVO6z1g&t=40s",
+   "what": "0:50 で暗い地平線が光り雲が真っ赤に染まる（噴火の始まり）。4:00 からは割れ目に沿って溶岩が噴き上がる近景",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 42104,
+   "camera": "afarTV のレイキャネス半島ライブカメラ",
+   "lat": 63.88,
+   "lng": -22.4
+  }
+ ],
+ "share": "真っ暗な地平線が突然光って空が赤く染まる。2024年11月20日、アイスランド噴火の始まり。"
+}

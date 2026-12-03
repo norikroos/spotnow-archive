@@ -1,0 +1,28 @@
+{
+ "slug": "2022-09-18-typhoon14-makurazaki",
+ "date": "2022-09-18",
+ "title": "台風14号、鹿児島に上陸する日の枕崎の海",
+ "category": "typhoon",
+ "summary": "2022年9月18日19時ごろ、台風14号が鹿児島市付近に上陸しました。上陸時の中心気圧は940hPa（確定値、速報は935hPa）で、気象庁は前日の17日に鹿児島県へ暴風・波浪・高潮の特別警報を出していました。枕崎の高台のカメラには、湾を埋める白い波と、強風にあおられるヤシの木が一日中映っています。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2209/17b/houdouhappyou_202209172240.html",
+  "https://www.jma.go.jp/jma/press/2212/20a/20221220_oshirase.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "Cmp1PMmKG7U",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【台風14号ライブカメラ】鹿児島県・枕崎市／空と海を臨む宿『Ocean Hotel Iwato』より映像提供　9月18日(日)7:00〜",
+   "t": 21600,
+   "url": "https://www.youtube.com/watch?v=Cmp1PMmKG7U&t=21600s",
+   "what": "昼すぎの枕崎の海。湾全体に白い波が立ち、手前のヤシの木が風に大きくしなる。8:56 以降は横殴りの雨で画面が白くかすむ",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 1456924,
+   "camera": "Ocean Hotel Iwato のカメラ（鹿児島県枕崎市）",
+   "lat": 31.27,
+   "lng": 130.3
+  }
+ ],
+ "share": "湾を埋める白い波としなるヤシの木。2022年9月18日、台風14号上陸の日の枕崎。"
+}

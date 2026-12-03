@@ -1,0 +1,28 @@
+{
+ "slug": "2021-01-08-snow-fukui",
+ "date": "2021-01-08",
+ "title": "福井市が雪に埋まった大雪",
+ "category": "snow",
+ "summary": "2021年1月8日から9日にかけて福井県嶺北を中心に大雪となり、福井市では2日間で約100cmの雪が降りました。福井の最深積雪は107cm（9日24時）に達し、平成30年2月豪雪に匹敵する規模でした。市街地の交差点が真っ白になり、車が雪のわだちをゆっくり進む様子が定点カメラに映っています。",
+ "sources": [
+  "https://www.data.jma.go.jp/fukui/shosai/PDF_news/sokuhou/20210107-11_snow.pdf",
+  "https://www.pref.fukui.lg.jp/doc/kikitaisaku/disaster_archive_fukui_d/fil/12ooyuki_R3_1.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "at4vcSRhzug",
+   "channel": "酒井電機株式会社",
+   "videoTitle": "2021年1月8日 　福井県福井市大雪 　ライブ配信　午前9時ごろ　　　　【ＳＤＫチャンネル】",
+   "t": 10,
+   "url": "https://www.youtube.com/watch?v=at4vcSRhzug&t=10s",
+   "what": "1月8日午前9時ごろ、雪で白く埋まった市街地の交差点。車がわだちの上をゆっくり行き交い、雪が降り続く",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 1243,
+   "camera": "酒井電機のライブカメラ（福井県福井市）",
+   "lat": 36.06,
+   "lng": 136.22
+  }
+ ],
+ "share": "交差点が真っ白に。2021年1月8日、2日で約100cm降った福井市の大雪を定点カメラで。"
+}

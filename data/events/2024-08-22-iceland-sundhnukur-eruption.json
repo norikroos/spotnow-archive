@@ -1,0 +1,28 @@
+{
+ "slug": "2024-08-22-iceland-sundhnukur-eruption",
+ "date": "2024-08-22",
+ "title": "アイスランド、割れ目が開く瞬間",
+ "category": "volcano",
+ "summary": "8月22日21時26分（現地時間）、アイスランド南西部スンドフヌークル火口列で噴火が始まりました。割れ目は1時間たらずで約3.9kmまで延び、この火口列では2023年12月以降6回目の噴火です。白い湯気が上がっていた溶岩原が突然裂け、夕暮れの中で溶岩が一直線に噴き上がる様子がライブカメラに残っています。",
+ "sources": [
+  "https://www.aljazeera.com/news/2024/8/23/volcano-near-icelands-grindavik-erupts-for-sixth-time-since-december",
+  "https://www.cbsnews.com/news/iceland-volcano-eruption-new-fissure-reykjanes-peninsula"
+ ],
+ "clips": [
+  {
+   "videoId": "D8c50LQp2U4",
+   "channel": "afarTV",
+   "videoTitle": "Aug 22, 2024: First Moments of the New Volcanic Eruption in Iceland",
+   "t": 20,
+   "url": "https://www.youtube.com/watch?v=D8c50LQp2U4&t=20s",
+   "what": "0:20 に溶岩原から白い湯気が噴き出し、0:40 で地面が裂けて溶岩が噴き上がる。6:00 以降は夕暮れの空を背に溶岩のカーテンが横一列に光る",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 82035,
+   "camera": "afarTV のレイキャネス半島ライブカメラ",
+   "lat": 63.88,
+   "lng": -22.4
+  }
+ ],
+ "share": "湯気の立つ溶岩原が裂けて、溶岩が一直線に噴き上がる。2024年8月22日、アイスランド噴火の最初の瞬間。"
+}

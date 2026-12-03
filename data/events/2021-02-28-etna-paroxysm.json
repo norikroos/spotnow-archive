@@ -1,0 +1,28 @@
+{
+ "slug": "2021-02-28-etna-paroxysm",
+ "date": "2021-02-28",
+ "title": "エトナ山、2週間で7回目の激しい噴火",
+ "category": "volcano",
+ "summary": "2月28日の朝、イタリア・シチリア島のエトナ山の南東火口で、2月16日から続く一連の激しい噴火の7回目が起きました。溶岩噴泉は約30分続き、火山礫が山麓に降りそそぎ、火山灰は東へ20km以上離れた町にも届きました。晴れた空に向かって、灰色の噴煙の柱が太く伸びていく様子を山のウェブカメラが映しています。",
+ "sources": [
+  "https://www.ingv.it/en/urp-press/Press-office/Press-releases/Etna-28-February-2021-in-the-morning-seventh-paroxysm-as-rapid-as-it-is-intense",
+  "https://eo.belspo.be/en/news/seventh-paroxysm-etna-volcano"
+ ],
+ "clips": [
+  {
+   "videoId": "0TxE0IBbH54",
+   "channel": "Vedetta Live Webcam Streaming",
+   "videoTitle": "Volcano Eruption Etna 28/02/2021",
+   "t": 990,
+   "url": "https://www.youtube.com/watch?v=0TxE0IBbH54&t=990s",
+   "what": "火口から灰色の噴煙が勢いよく立ちのぼる。0:33 以降は噴煙の柱が太く暗くなり、0:44〜0:55 には画面いっぱいの黒い柱になる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 3228,
+   "camera": "Vedetta のエトナ山ウェブカメラ（イタリア・シチリア島）",
+   "lat": 37.75,
+   "lng": 15.0
+  }
+ ],
+ "share": "晴れた空へ太い噴煙の柱。2021年2月28日、エトナ山の連続噴火7回目をウェブカメラで。"
+}

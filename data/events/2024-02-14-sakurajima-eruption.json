@@ -1,0 +1,28 @@
+{
+ "slug": "2024-02-14-sakurajima-eruption",
+ "date": "2024-02-14",
+ "title": "桜島で噴煙5000mの爆発",
+ "category": "volcano",
+ "summary": "2月14日18時33分、桜島の南岳山頂火口で爆発が起き、噴煙が火口縁上5000mまで上がりました。噴煙5000mは2020年8月以来で、夕暮れの空に黒い噴煙が立ち上り、山腹を赤い噴石が転がる様子が定点カメラに映りました。",
+ "sources": [
+  "https://ds.data.jma.go.jp/svd/vois/data/report/volinfo/VK20240214201000_506.html",
+  "https://www.jma.go.jp/jma/kishou/know/kazan/qvaf/20240214_sakurajima.html"
+ ],
+ "clips": [
+  {
+   "videoId": "huUjR_WbTOc",
+   "channel": "財宝公式チャンネル",
+   "videoTitle": "【5000ｍ】 爆発的噴火 2024年2月14日 18:33 桜島 / Sakurajima Explosive Eruption",
+   "t": 10,
+   "url": "https://www.youtube.com/watch?v=huUjR_WbTOc&t=10s",
+   "what": "火口から噴煙が湧き上がり雲を突き抜ける。1:40 前後で山腹に赤い噴石・火映が広がる（Camera C、その後 B・A の順に別角度）",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 229860,
+   "camera": "財宝の桜島ライブカメラ（鹿児島県垂水市）",
+   "lat": 31.5,
+   "lng": 130.72
+  }
+ ],
+ "share": "夕暮れの桜島から黒い噴煙が5000mへ。2024年2月14日の爆発を定点カメラで。"
+}

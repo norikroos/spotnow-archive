@@ -1,0 +1,27 @@
+{
+ "slug": "2023-01-25-snow-kyoto",
+ "date": "2023-01-25",
+ "title": "最強寒波で京都が雪化粧",
+ "category": "snow",
+ "summary": "強い冬型の気圧配置で京都市内にも雪が積もり、京都市中京区では24日に最深積雪15cmを観測しました。翌25日の朝、嵐山の竹林や北野天満宮、花見小路が白く染まる珍しい景色が定点カメラに映りました。",
+ "sources": [
+  "https://www.data.jma.go.jp/kyoto/8_disaster/case/2023_1.html"
+ ],
+ "clips": [
+  {
+   "videoId": "cLKXTNHmqPY",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【積雪実況ライブカメラ】京都市内（京都市観光協会）／今季最強寒波で大雪警戒 2023年1月25日",
+   "t": 2750,
+   "url": "https://www.youtube.com/watch?v=cLKXTNHmqPY&t=2750s",
+   "what": "嵐山・竹林の小径。竹に雪が積もり、小径も真っ白（0:13 付近からは雪の北野天満宮前も映る）",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 123094,
+   "camera": "京都市観光協会のライブカメラ（竹林の小径・北野天満宮前・花見小路ほか、京都市）",
+   "lat": 35.017,
+   "lng": 135.672
+  }
+ ],
+ "share": "竹林も天満宮も真っ白に。2023年1月、最強寒波の朝の京都を定点カメラで。"
+}

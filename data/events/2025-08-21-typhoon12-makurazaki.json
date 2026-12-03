@@ -1,0 +1,28 @@
+{
+ "slug": "2025-08-21-typhoon12-makurazaki",
+ "date": "2025-08-21",
+ "title": "台風12号上陸、白波の枕崎の海",
+ "category": "typhoon",
+ "summary": "8月21日9時に鹿児島県の西の海上で発生した台風12号（レンレン）は、同日17時過ぎに日置市付近に上陸しました。発生から半日足らずでの上陸で、上陸のころ枕崎の湾は一面白波に覆われていました。",
+ "sources": [
+  "https://www.data.jma.go.jp/fukuoka/chosa/saigai/20250821-0822_kagoshima.pdf",
+  "https://weathernews.jp/news/202508/210256/"
+ ],
+ "clips": [
+  {
+   "videoId": "0ZeiTVigbBg",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【ライブ】\"ヤッシー\"の様子は？ 台風12号が発生【LIVE】（2025年8月21日）ANN/テレ朝",
+   "t": 350,
+   "url": "https://www.youtube.com/watch?v=0ZeiTVigbBg&t=350s",
+   "what": "17時ごろ、灰色の空の下で湾全体に白波が立ち、手前のヤシの木が風に揺れる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 11726,
+   "camera": "空と海を臨む宿 Ocean Hotel Iwato のカメラ（鹿児島県枕崎市）",
+   "lat": 31.27,
+   "lng": 130.3
+  }
+ ],
+ "share": "発生から半日で上陸した台風12号。2025年8月21日夕方、白波の枕崎の湾。"
+}

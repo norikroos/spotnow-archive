@@ -1,0 +1,28 @@
+{
+ "slug": "2025-08-28-shinmoedake-eruption",
+ "date": "2025-08-28",
+ "title": "新燃岳の噴煙5500m、桜島のカメラにも",
+ "category": "volcano",
+ "summary": "8月28日4時53分、霧島山・新燃岳で噴火が発生し、噴煙は火口縁上5500mまで上がりました。5000m以上は7月3日以来で、夜明けの鹿児島の空には、遠く新燃岳から流れてきた噴煙が帯のように伸びていました。",
+ "sources": [
+  "https://ds.data.jma.go.jp/svd/vois/data/report/volinfo/VK20250828080000_551.html",
+  "https://weathernews.jp/news/202508/280056/"
+ ],
+ "clips": [
+  {
+   "videoId": "5jX7cQc_bhA",
+   "channel": "桜島ちゃん。(桜島ライブカメラちゃんねる)",
+   "videoTitle": "【新燃岳噴火速報】桜島ライブカメラに映り込む新燃岳の噴煙。",
+   "t": 850,
+   "url": "https://www.youtube.com/watch?v=5jX7cQc_bhA&t=850s",
+   "what": "5時過ぎの朝焼けの空に、画面左から横へ長く伸びる黒い噴煙の帯。下に桜島のシルエットと鹿児島市街の明かり（配信の等倍ハイライト）",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 383,
+   "camera": "桜島ライブカメラ（鹿児島市街地から桜島方向）",
+   "lat": 31.58,
+   "lng": 130.54
+  }
+ ],
+ "share": "朝焼けの空を横切る黒い帯は新燃岳の噴煙。2025年8月28日、鹿児島から。"
+}

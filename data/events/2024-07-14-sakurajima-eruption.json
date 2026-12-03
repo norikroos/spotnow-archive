@@ -1,0 +1,27 @@
+{
+ "slug": "2024-07-14-sakurajima-eruption",
+ "date": "2024-07-14",
+ "title": "夏の桜島、噴煙4500m",
+ "category": "volcano",
+ "summary": "7月14日18時19分、桜島で爆発が発生し、噴煙は火口上4500mまで上がりました。雲の下から黒い噴煙が一気にふくらみ、錦江湾越しのカメラにもきのこ状の噴煙が映りました。",
+ "sources": [
+  "https://weathernews.jp/news/202407/140225/"
+ ],
+ "clips": [
+  {
+   "videoId": "jmh3g1k7Yxw",
+   "channel": "財宝公式チャンネル",
+   "videoTitle": "2024年7月14日 18:19 桜島 爆発的噴火 4500ｍ / Sakurajima Explosive Eruption",
+   "t": 55,
+   "url": "https://www.youtube.com/watch?v=jmh3g1k7Yxw&t=55s",
+   "what": "山頂の雲の下から黒い噴煙が急にふくらむ（10倍速）。3:50 からは湾と市街越しの遠景で噴煙柱が見える",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 19536,
+   "camera": "財宝の桜島ライブカメラ（鹿児島県垂水市）",
+   "lat": 31.5,
+   "lng": 130.72
+  }
+ ],
+ "share": "夏の夕方、雲の下から黒い噴煙がふくらむ。2024年7月14日、桜島の爆発。"
+}

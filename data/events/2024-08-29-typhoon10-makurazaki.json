@@ -1,0 +1,29 @@
+{
+ "slug": "2024-08-29-typhoon10-makurazaki",
+ "date": "2024-08-29",
+ "title": "台風10号、枕崎のヤシの木が暴風にしなる",
+ "category": "typhoon",
+ "summary": "台風10号（サンサン）は8月29日8時頃に鹿児島県薩摩川内市付近に上陸しました。上陸前の未明から枕崎では風が強まり、最大瞬間風速51.5m/sを観測。海辺のヤシの木「ヤッシー」が暴風に大きくしなる姿を多くの人が見守りました。",
+ "sources": [
+  "https://www.data.jma.go.jp/nagoya/oshirase/oshirase_20240829_setumei.pdf",
+  "https://weathernews.jp/news/202408/290175/",
+  "https://weathernews.jp/news/202408/290095/"
+ ],
+ "clips": [
+  {
+   "videoId": "22OVcUsCmoE",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【#台風10号 #ライブカメラ 】鹿児島県枕崎市・非常に強い台風10号 枕崎も暴風域内に／2024年8月29日（木）＜ヤッシーの様子＞",
+   "t": 7080,
+   "url": "https://www.youtube.com/watch?v=22OVcUsCmoE&t=7080s",
+   "what": "29日未明（1時台）、夜の海岸を背にヤシの木が暴風で横倒しに近いほどしなる。9:50 以降は明るくなった湾に白波が広がる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 1588346,
+   "camera": "空と海を臨む宿 Ocean Hotel Iwato のカメラ（鹿児島県枕崎市）",
+   "lat": 31.27,
+   "lng": 130.3
+  }
+ ],
+ "share": "暴風にしなり続けたヤシの木。2024年8月29日、台風10号接近中の枕崎。"
+}

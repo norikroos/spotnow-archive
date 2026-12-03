@@ -1,0 +1,28 @@
+{
+ "slug": "2026-02-08-snow-tokyo-station",
+ "date": "2026-02-08",
+ "title": "強烈寒波で雪の東京駅",
+ "category": "snow",
+ "summary": "非常に強い寒気の影響で2月8日は関東の平地でも雪となり、東京都心でも積雪を観測しました。赤レンガの東京駅丸の内駅舎のドームや駅前広場が白くなり、夕方にはライトアップされた雪の駅舎が映りました。",
+ "sources": [
+  "https://weathernews.jp/news/202602/080056/",
+  "https://weathernews.jp/news/202602/090066/"
+ ],
+ "clips": [
+  {
+   "videoId": "Rjn502xAeXo",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【ライブカメラ】“強烈な寒波” 東京駅の様子 関東各地で雪【LIVE】(2026年2月8日) ANN/テレ朝",
+   "t": 4110,
+   "url": "https://www.youtube.com/watch?v=Rjn502xAeXo&t=4110s",
+   "what": "昼前の丸の内駅舎。ドーム屋根と駅前広場に雪が積もり、背後の高層ビルが雪でかすむ。7:10 前後でライトアップが点灯",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 64210,
+   "camera": "テレビ朝日の東京駅ライブカメラ（東京都千代田区丸の内）",
+   "lat": 35.681,
+   "lng": 139.767
+  }
+ ],
+ "share": "赤レンガの駅舎に雪が積もった日。2026年2月8日、寒波の東京駅。"
+}

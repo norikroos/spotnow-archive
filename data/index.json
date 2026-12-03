@@ -1,5 +1,5 @@
 {
- "count": 28,
+ "count": 36,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -24,6 +24,14 @@
    "category": "eclipse",
    "share": "ひな祭りの夜、月が赤銅色に。2026年3月3日の皆既月食を北海道から。",
    "clips": 2
+  },
+  {
+   "slug": "2026-02-08-snow-tokyo-station",
+   "date": "2026-02-08",
+   "title": "強烈寒波で雪の東京駅",
+   "category": "snow",
+   "share": "赤レンガの駅舎に雪が積もった日。2026年2月8日、寒波の東京駅。",
+   "clips": 1
   },
   {
    "slug": "2026-02-03-diamond-fuji-skytree",
@@ -80,6 +88,22 @@
    "category": "eclipse",
    "share": "2025年9月8日未明、満月が赤銅色に。富士山の上に浮かんだ赤い月をもう一度。",
    "clips": 3
+  },
+  {
+   "slug": "2025-08-28-shinmoedake-eruption",
+   "date": "2025-08-28",
+   "title": "新燃岳の噴煙5500m、桜島のカメラにも",
+   "category": "volcano",
+   "share": "朝焼けの空を横切る黒い帯は新燃岳の噴煙。2025年8月28日、鹿児島から。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-08-21-typhoon12-makurazaki",
+   "date": "2025-08-21",
+   "title": "台風12号上陸、白波の枕崎の海",
+   "category": "typhoon",
+   "share": "発生から半日で上陸した台風12号。2025年8月21日夕方、白波の枕崎の湾。",
+   "clips": 1
   },
   {
    "slug": "2025-02-12-kasagumo-tsurushigumo",
@@ -154,6 +178,14 @@
    "clips": 1
   },
   {
+   "slug": "2024-08-29-typhoon10-makurazaki",
+   "date": "2024-08-29",
+   "title": "台風10号、枕崎のヤシの木が暴風にしなる",
+   "category": "typhoon",
+   "share": "暴風にしなり続けたヤシの木。2024年8月29日、台風10号接近中の枕崎。",
+   "clips": 1
+  },
+  {
    "slug": "2024-08-03-nagaoka-phoenix",
    "date": "2024-08-03",
    "title": "長岡花火のフェニックス、能登へのエールも込めて",
@@ -167,6 +199,14 @@
    "title": "第47回隅田川花火大会",
    "category": "fireworks",
    "share": "2024年の隅田川花火、テレ東の定点カメラから。川面に映る大輪をもう一度。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-07-14-sakurajima-eruption",
+   "date": "2024-07-14",
+   "title": "夏の桜島、噴煙4500m",
+   "category": "volcano",
+   "share": "夏の夕方、雲の下から黒い噴煙がふくらむ。2024年7月14日、桜島の爆発。",
    "clips": 1
   },
   {
@@ -192,6 +232,22 @@
    "category": "sakura",
    "share": "地震で傾いたままのカメラに、満開の桜と走る列車。2024年春の能登さくら駅。",
    "clips": 1
+  },
+  {
+   "slug": "2024-02-14-sakurajima-eruption",
+   "date": "2024-02-14",
+   "title": "桜島で噴煙5000mの爆発",
+   "category": "volcano",
+   "share": "夕暮れの桜島から黒い噴煙が5000mへ。2024年2月14日の爆発を定点カメラで。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-02-05-snow-tokyo",
+   "date": "2024-02-05",
+   "title": "南岸低気圧で東京都心に積雪8cm",
+   "category": "snow",
+   "share": "都心で積雪8cm。2024年2月5日、首都高と河口湖が白く変わっていく一日。",
+   "clips": 2
   },
   {
    "slug": "2024-01-25-pearl-fuji-wolf-moon",
@@ -223,6 +279,14 @@
    "title": "南の島で部分日食",
    "category": "eclipse",
    "share": "2023年4月20日、石垣島の太陽が欠けた。国立天文台の中継で見る部分日食。",
+   "clips": 1
+  },
+  {
+   "slug": "2023-01-25-snow-kyoto",
+   "date": "2023-01-25",
+   "title": "最強寒波で京都が雪化粧",
+   "category": "snow",
+   "share": "竹林も天満宮も真っ白に。2023年1月、最強寒波の朝の京都を定点カメラで。",
    "clips": 1
   }
  ]

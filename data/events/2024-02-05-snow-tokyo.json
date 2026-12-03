@@ -1,0 +1,42 @@
+{
+ "slug": "2024-02-05-snow-tokyo",
+ "date": "2024-02-05",
+ "title": "南岸低気圧で東京都心に積雪8cm",
+ "category": "snow",
+ "summary": "南岸低気圧が発達しながら通過し、東京都心（北の丸公園）で最深積雪8cmを観測、23区に大雪警報が出ました。都心の首都高や富士山麓の河口湖の交差点が、昼から夜にかけてみるみる白くなっていく様子が残っています。",
+ "sources": [
+  "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2024/20240205-0206_snow_tk.pdf",
+  "https://weathernews.jp/news/202402/060065/"
+ ],
+ "clips": [
+  {
+   "videoId": "otbXmKmKk1w",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【4K】大雪ライブカメラ　東京・大手町　首都高速道路C1都心環状線　2024年2月5日(月)②",
+   "t": 16890,
+   "url": "https://www.youtube.com/watch?v=otbXmKmKk1w&t=16890s",
+   "what": "日没後の大手町。首都高C1沿いの地面や植え込みが雪で白くなり、渋滞する車のライトが連なる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 96716,
+   "camera": "ウェザーニュースの大手町カメラ（首都高C1都心環状線、東京都千代田区）",
+   "lat": 35.687,
+   "lng": 139.764
+  },
+  {
+   "videoId": "bzGqc-zccUc",
+   "channel": "【KTV】ケーブルテレビ河口湖",
+   "videoTitle": "2024年2月5日【LIVE】お天気カメラ　山梨県　富士河口湖町　雪情報　大雪警報",
+   "t": 17870,
+   "url": "https://www.youtube.com/watch?v=bzGqc-zccUc&t=17870s",
+   "what": "4画面の交差点カメラ。屋根や道路わき、ロータリーが雪で白く覆われている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 56805,
+   "camera": "ケーブルテレビ河口湖のお天気カメラ（河口湖駅周辺の交差点、山梨県富士河口湖町）",
+   "lat": 35.498,
+   "lng": 138.765
+  }
+ ],
+ "share": "都心で積雪8cm。2024年2月5日、首都高と河口湖が白く変わっていく一日。"
+}

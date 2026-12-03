@@ -1,0 +1,28 @@
+{
+ "slug": "2026-02-04-sapporo-snow-festival",
+ "date": "2026-02-04",
+ "title": "さっぽろ雪まつり開幕、雪の鶴ヶ城",
+ "category": "crowd",
+ "summary": "第76回さっぽろ雪まつりが2026年2月4日に開幕し、大通会場には5基の大雪像が並んだ。大通8丁目の雪のHTB広場には会津の鶴ヶ城をかたどった大雪像が作られ、夜はライトアップとプロジェクションマッピングで照らされた。HTBが雪像前の定点カメラを生配信した。",
+ "sources": [
+  "https://rurubu.jp/andmore/spot/20001097",
+  "https://www.city.sapporo.jp/chuo/news/r7/20260114.html"
+ ],
+ "clips": [
+  {
+   "videoId": "DaPnBHQiVKY",
+   "channel": "HTB北海道テレビ",
+   "videoTitle": "【LIVE】さっぽろ雪まつりライブカメラ 雪のHTB広場「会津 鶴ヶ城」／SAPPORO SNOW FESTIVAL 2026 STREAMING from Odori-8-Chome",
+   "t": 3510,
+   "url": "https://www.youtube.com/watch?v=DaPnBHQiVKY&t=3510s",
+   "what": "開幕初日の夕方、雪で作った鶴ヶ城の天守が金色に照らされ、その後は色の変わる映像が投影される",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 20999,
+   "camera": "HTBの大通8丁目雪像前の定点カメラ（札幌市中央区）",
+   "lat": 43.0597,
+   "lng": 141.344
+  }
+ ],
+ "share": "雪で作った鶴ヶ城が光をまとう。2026年さっぽろ雪まつり、開幕初日の夜。"
+}

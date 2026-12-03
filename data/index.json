@@ -1,5 +1,5 @@
 {
- "count": 51,
+ "count": 67,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -7,6 +7,22 @@
    "title": "八芳園の庭園が赤一色に",
    "category": "other",
    "share": "都心の日本庭園が真っ赤に。白金台・八芳園の紅葉ライトアップを生中継で。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-11-23-nagano-ebisuko-fireworks",
+   "date": "2026-11-23",
+   "title": "第120回長野えびす講煙火大会",
+   "category": "fireworks",
+   "share": "晩秋の夜空に約1万発。第120回を迎えた長野えびす講煙火大会のフィナーレ。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-10-31-shibuya-halloween",
+   "date": "2026-10-31",
+   "title": "6年ぶり「土曜日ハロウィーン」の渋谷",
+   "category": "crowd",
+   "share": "土曜日と重なった2026年のハロウィーン。人で埋まっては空くスクランブル交差点を定点で。",
    "clips": 1
   },
   {
@@ -18,11 +34,51 @@
    "clips": 1
   },
   {
+   "slug": "2026-08-29-omagari-fireworks",
+   "date": "2026-08-29",
+   "title": "第98回大曲の花火、大会提供花火",
+   "category": "fireworks",
+   "share": "2026年の大曲の花火。視界の端から端まで埋め尽くす大会提供花火のクライマックス。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-08-13-kachimai-fireworks",
+   "date": "2026-08-13",
+   "title": "第74回勝毎花火大会",
+   "category": "fireworks",
+   "share": "レーザーと花火が重なる、2026年の勝毎花火。十勝毎日新聞の公式配信から。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-08-02-aomori-nebuta",
+   "date": "2026-08-02",
+   "title": "青森ねぶた祭、初日の大型ねぶた運行",
+   "category": "crowd",
+   "share": "2026年の青森ねぶた祭、初日。光る大型ねぶたが沿道の人垣の前を進む。",
+   "clips": 1
+  },
+  {
    "slug": "2026-07-28-kumamoto-earthquake",
    "date": "2026-07-28",
    "title": "令和8年熊本地震 人吉の球磨川カメラが揺れる",
    "category": "other",
    "share": "2026年7月28日16時27分、熊本で震度7。人吉の球磨川を映す定点カメラが、揺れで大きくぶれた。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-07-17-gion-yamahoko-junko",
+   "date": "2026-07-17",
+   "title": "祇園祭、前祭の山鉾巡行",
+   "category": "crowd",
+   "share": "2026年の祇園祭・山鉾巡行。交差点で巨大な鉾の向きを変える「辻回し」を真上から。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-07-15-hakata-oiyamakasa",
+   "date": "2026-07-15",
+   "title": "博多祇園山笠、追い山笠の櫛田入り",
+   "category": "crowd",
+   "share": "夜明け前の櫛田神社に一番山笠が駆け込む。2026年の追い山笠。",
    "clips": 1
   },
   {
@@ -50,11 +106,27 @@
    "clips": 1
   },
   {
+   "slug": "2026-02-04-sapporo-snow-festival",
+   "date": "2026-02-04",
+   "title": "さっぽろ雪まつり開幕、雪の鶴ヶ城",
+   "category": "crowd",
+   "share": "雪で作った鶴ヶ城が光をまとう。2026年さっぽろ雪まつり、開幕初日の夜。",
+   "clips": 1
+  },
+  {
    "slug": "2026-02-03-diamond-fuji-skytree",
    "date": "2026-02-03",
    "title": "スカイツリーと重なるダイヤモンド富士",
    "category": "diamond-fuji",
    "share": "スカイツリーの先に富士山、その頂に夕日。2026年2月3日、一直線に並んだ夕方。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-01-30-kobe-luminarie",
+   "date": "2026-01-30",
+   "title": "第31回神戸ルミナリエ、点灯の瞬間",
+   "category": "crowd",
+   "share": "2026年の神戸ルミナリエ、点灯式。合唱のなかで光がともる瞬間。",
    "clips": 1
   },
   {
@@ -64,6 +136,30 @@
    "category": "sunrise",
    "share": "2026年の初日の出を、精進湖、雲海の上、池袋から。富士山の稜線から昇る元日の太陽。",
    "clips": 3
+  },
+  {
+   "slug": "2026-01-01-london-new-year-fireworks",
+   "date": "2026-01-01",
+   "title": "ロンドン、ビッグ・ベンの鐘で2026年",
+   "category": "crowd",
+   "share": "日本時間の元日朝9時、ロンドンが2026年に。ビッグ・ベンの鐘と同時に上がる花火。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-01-01-times-square-ball-drop",
+   "date": "2026-01-01",
+   "title": "タイムズスクエア、新しいボールで2026年",
+   "category": "crowd",
+   "share": "日本時間の元日午後2時、ニューヨークが2026年に。紙吹雪のタイムズスクエアを。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-12-31-sydney-new-year-fireworks",
+   "date": "2025-12-31",
+   "title": "シドニー湾の年越し花火（2026年へ）",
+   "category": "crowd",
+   "share": "日本時間の夜10時、ひと足早く新年を迎えるシドニー湾。ハーバーブリッジが花火に包まれる瞬間。",
+   "clips": 1
   },
   {
    "slug": "2025-12-14-geminids",
@@ -135,6 +231,22 @@
    "title": "台風12号上陸、白波の枕崎の海",
    "category": "typhoon",
    "share": "発生から半日で上陸した台風12号。2025年8月21日夕方、白波の枕崎の湾。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-08-15-suwako-fireworks",
+   "date": "2025-08-15",
+   "title": "第77回諏訪湖祭湖上花火大会",
+   "category": "fireworks",
+   "share": "2025年の諏訪湖花火。湖面で開く赤い水上スターマインを、湖畔のカメラから。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-08-02-nagaoka-phoenix",
+   "date": "2025-08-02",
+   "title": "長岡花火、フェニックス誕生から20年",
+   "category": "fireworks",
+   "share": "フェニックス誕生から20年。2025年の長岡花火、信濃川の横幅いっぱいに開く大輪をもう一度。",
    "clips": 1
   },
   {
@@ -378,6 +490,14 @@
    "clips": 1
   },
   {
+   "slug": "2023-08-29-kumano-fireworks",
+   "date": "2023-08-29",
+   "title": "4年ぶりの熊野大花火、海上自爆",
+   "category": "fireworks",
+   "share": "延期を乗り越えて4年ぶりに開かれた熊野大花火。海面で扇のように開く「海上自爆」を。",
+   "clips": 1
+  },
+  {
    "slug": "2023-04-20-partial-solar-eclipse",
    "date": "2023-04-20",
    "title": "南の島で部分日食",
@@ -399,6 +519,14 @@
    "title": "最強寒波で京都が雪化粧",
    "category": "snow",
    "share": "竹林も天満宮も真っ白に。2023年1月、最強寒波の朝の京都を定点カメラで。",
+   "clips": 1
+  },
+  {
+   "slug": "2023-01-01-london-new-year-fireworks",
+   "date": "2023-01-01",
+   "title": "ロンドンの年越し花火、3年ぶりに観客の前で",
+   "category": "crowd",
+   "share": "観客が3年ぶりにテムズ川沿いへ。2023年を迎えたロンドンの花火。",
    "clips": 1
   },
   {

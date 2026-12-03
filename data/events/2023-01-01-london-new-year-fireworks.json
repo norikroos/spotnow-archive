@@ -1,0 +1,27 @@
+{
+ "slug": "2023-01-01-london-new-year-fireworks",
+ "date": "2023-01-01",
+ "title": "ロンドンの年越し花火、3年ぶりに観客の前で",
+ "category": "crowd",
+ "summary": "日本時間2023年1月1日午前9時、ロンドンでビッグ・ベンの鐘とともに新年の花火が始まった。コロナ禍でテレビ中継のみが続き、テムズ川沿いに観客が戻ったのは3年ぶりで、10万人以上が見守った。花火1万2000発とドローン400機で、亡くなったエリザベス女王への追悼なども表現された。",
+ "sources": [
+  "https://www.london.gov.uk/media-centre/mayors-press-release/london-sends-message-of-love-and-unity-to-the-world-with-unique-fireworks-and-drone-spectacular-to-welcome-2023"
+ ],
+ "clips": [
+  {
+   "videoId": "2FcDNi1HkfI",
+   "channel": "BBC",
+   "videoTitle": "Happy New Year Live! 🎆 London Fireworks 2023 🔴 BBC",
+   "t": 40,
+   "url": "https://www.youtube.com/watch?v=2FcDNi1HkfI&t=40s",
+   "what": "ビッグ・ベンの時計が0時を指し、時計塔の両脇で白い花火がはじける。続いてロンドン・アイから赤い花火が噴き出す",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 6801576,
+   "camera": "BBCのテムズ川沿い中継カメラ（ロンドン・ウェストミンスター）",
+   "lat": 51.5007,
+   "lng": -0.1246
+  }
+ ],
+ "share": "観客が3年ぶりにテムズ川沿いへ。2023年を迎えたロンドンの花火。"
+}

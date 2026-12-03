@@ -1,0 +1,41 @@
+{
+ "slug": "2026-11-08-aichi-earthquake",
+ "date": "2026-11-08",
+ "title": "愛知で震度5強",
+ "category": "other",
+ "summary": "気象庁によると、2026年11月8日1時4分ごろ東海地方で深さ約40km、マグニチュード5.7の地震があり、愛知県知多市で最大震度5強を観測した。津波の心配はなかった。真夜中の地震で、豊橋や浜名湖の情報カメラが夜景ごと揺れる様子を映していた。",
+ "sources": [
+  "https://www.data.jma.go.jp/eqdb/data/shindo/#20261108010434"
+ ],
+ "clips": [
+  {
+   "videoId": "gIVX61Zv56s",
+   "channel": "日テレNEWS",
+   "videoTitle": "【愛知・知多市で震度5強】揺れの瞬間　地震発生時のライブカメラ",
+   "t": 86,
+   "what": "豊橋市の大通りを見下ろす夜の情報カメラ。画面の時刻1時4分51秒から57秒ごろ、ビルと街灯の位置が上下にずれ、画面全体がぶれる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 276734,
+   "camera": "テレビ局の情報カメラ（愛知県豊橋市）",
+   "lat": 34.76,
+   "lng": 137.39,
+   "url": "https://www.youtube.com/watch?v=gIVX61Zv56s&t=86s"
+  },
+  {
+   "videoId": "A3905L4fat4",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【速報】愛知県西部で震度5強　津波の心配なし　カメラが揺れる様子も(2026年11月8日)",
+   "t": 232,
+   "what": "浜名湖に架かる橋の明かりを映す夜のカメラ。画面の時刻1時4分54秒から59秒ごろ、橋と水面に映る光が左右にずれて二重にぶれる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 58076,
+   "camera": "テレビ局の情報カメラ（静岡県・浜名湖）",
+   "lat": 34.69,
+   "lng": 137.6,
+   "url": "https://www.youtube.com/watch?v=A3905L4fat4&t=232s"
+  }
+ ],
+ "share": "2026年11月8日午前1時4分、愛知で震度5強。豊橋の夜の大通りを映す定点カメラが、揺れで大きくぶれた。"
+}

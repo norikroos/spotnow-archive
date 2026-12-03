@@ -1,0 +1,27 @@
+{
+ "slug": "2021-03-20-miyagi-oki-earthquake",
+ "date": "2021-03-20",
+ "title": "宮城で震度5強",
+ "category": "other",
+ "summary": "気象庁によると、2021年3月20日18時9分ごろ宮城県沖の深さ59kmでマグニチュード6.9の地震があり、宮城県で最大震度5強を観測した。宮城県には一時津波注意報が出された。震度5弱だった岩手県大船渡市では、夜景を映すカメラが上下左右に揺れ続けた。",
+ "sources": [
+  "https://www.data.jma.go.jp/eqdb/data/shindo/#20210320180944"
+ ],
+ "clips": [
+  {
+   "videoId": "mwWYyXoe618",
+   "channel": "ANNnewsCH",
+   "videoTitle": "上下左右に激しい揺れ・・・震度5弱の岩手・大船渡市(2021年3月20日)",
+   "t": 0,
+   "what": "大船渡市の夜の街明かりを映すカメラ。冒頭から約10秒間、明かりが縦横に流れて尾を引くほど画面が激しく揺れ続ける",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 23041,
+   "camera": "テレビ局の情報カメラ（岩手県大船渡市）",
+   "lat": 39.08,
+   "lng": 141.71,
+   "url": "https://www.youtube.com/watch?v=mwWYyXoe618&t=0s"
+  }
+ ],
+ "share": "2021年3月20日18時9分、宮城県沖でM6.9。大船渡の夜景を映すカメラは、明かりが流れるほど揺れた。"
+}

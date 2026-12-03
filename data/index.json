@@ -1,5 +1,5 @@
 {
- "count": 109,
+ "count": 114,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -16,6 +16,14 @@
    "category": "fireworks",
    "share": "晩秋の夜空に約1万発。第120回を迎えた長野えびす講煙火大会のフィナーレ。",
    "clips": 1
+  },
+  {
+   "slug": "2026-11-08-aichi-earthquake",
+   "date": "2026-11-08",
+   "title": "愛知で震度5強",
+   "category": "other",
+   "share": "2026年11月8日午前1時4分、愛知で震度5強。豊橋の夜の大通りを映す定点カメラが、揺れで大きくぶれた。",
+   "clips": 2
   },
   {
    "slug": "2026-10-31-shibuya-halloween",
@@ -642,6 +650,14 @@
    "clips": 1
   },
   {
+   "slug": "2024-03-15-fukushima-oki-earthquake",
+   "date": "2024-03-15",
+   "title": "福島で震度5弱",
+   "category": "other",
+   "share": "2024年3月15日0時14分、福島県沖でM5.8。富岡町の夜景を映すカメラで、街明かりが光の筋になった。",
+   "clips": 1
+  },
+  {
    "slug": "2024-02-17-h3-tf2-launch",
    "date": "2024-02-17",
    "title": "H3ロケット2号機、打ち上げ成功",
@@ -746,6 +762,14 @@
    "clips": 1
   },
   {
+   "slug": "2023-05-05-noto-earthquake",
+   "date": "2023-05-05",
+   "title": "石川で震度6強",
+   "category": "other",
+   "share": "2023年5月5日14時42分、能登で震度6強。珠洲の家並みを映すカメラは、画面ごと大きく揺さぶられた。",
+   "clips": 1
+  },
+  {
    "slug": "2023-04-20-partial-solar-eclipse",
    "date": "2023-04-20",
    "title": "南の島で部分日食",
@@ -767,6 +791,14 @@
    "title": "満開の隅田川の桜並木",
    "category": "sakura",
    "share": "全国トップで満開になった東京、隅田川の桜並木。2023年3月24日。",
+   "clips": 1
+  },
+  {
+   "slug": "2023-02-25-kushiro-oki-earthquake",
+   "date": "2023-02-25",
+   "title": "北海道で震度5弱",
+   "category": "other",
+   "share": "2023年2月25日22時27分、釧路沖の地震で根室は震度5弱。花咲の夜景を映すカメラが横に揺れた。",
    "clips": 1
   },
   {
@@ -847,6 +879,14 @@
    "title": "スーパームーンの皆既月食",
    "category": "eclipse",
    "share": "2021年いちばん大きな満月が、地球の影で赤く染まった。釧路の望遠鏡がとらえた皆既月食。",
+   "clips": 1
+  },
+  {
+   "slug": "2021-03-20-miyagi-oki-earthquake",
+   "date": "2021-03-20",
+   "title": "宮城で震度5強",
+   "category": "other",
+   "share": "2021年3月20日18時9分、宮城県沖でM6.9。大船渡の夜景を映すカメラは、明かりが流れるほど揺れた。",
    "clips": 1
   },
   {

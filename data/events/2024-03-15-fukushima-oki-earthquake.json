@@ -1,0 +1,27 @@
+{
+ "slug": "2024-03-15-fukushima-oki-earthquake",
+ "date": "2024-03-15",
+ "title": "福島で震度5弱",
+ "category": "other",
+ "summary": "気象庁によると、2024年3月15日0時14分ごろ福島県沖の深さ50kmでマグニチュード5.8の地震があり、福島県の川俣町と楢葉町で最大震度5弱を観測した。津波の心配はなかった。真夜中、富岡町の情報カメラが映す街明かりが、揺れで光の筋になった。",
+ "sources": [
+  "https://www.data.jma.go.jp/eqdb/data/shindo/#20240315001436"
+ ],
+ "clips": [
+  {
+   "videoId": "5rXrV44SHEM",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【地震発生の瞬間】福島で震度5弱　激しく揺れる富岡町の情報カメラ(2024年3月15日)",
+   "t": 5,
+   "what": "富岡町の夜の街明かりを映す情報カメラ。画面の時刻0時14分51秒から15分9秒ごろ、明かりが横に長い光の筋になるほど激しく揺れ、やがて収まる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 49964,
+   "camera": "テレビ局の情報カメラ（福島県富岡町）",
+   "lat": 37.34,
+   "lng": 141.0,
+   "url": "https://www.youtube.com/watch?v=5rXrV44SHEM&t=5s"
+  }
+ ],
+ "share": "2024年3月15日0時14分、福島県沖でM5.8。富岡町の夜景を映すカメラで、街明かりが光の筋になった。"
+}

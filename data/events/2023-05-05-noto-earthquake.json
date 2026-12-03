@@ -1,0 +1,27 @@
+{
+ "slug": "2023-05-05-noto-earthquake",
+ "date": "2023-05-05",
+ "title": "石川で震度6強",
+ "category": "other",
+ "summary": "気象庁によると、2023年5月5日14時42分ごろ能登半島沖の深さ12kmでマグニチュード6.5の地震があり、石川県珠洲市で最大震度6強を観測した。大型連休の昼下がり、珠洲の家並みを見下ろすカメラが大きく揺れた。",
+ "sources": [
+  "https://www.data.jma.go.jp/eqdb/data/shindo/#20230505144204"
+ ],
+ "clips": [
+  {
+   "videoId": "VG_cT8ATYd8",
+   "channel": "ANNnewsCH",
+   "videoTitle": "石川・珠洲市、高屋漁港、輪島市の地震発生の瞬間映像(2023年5月5日)",
+   "t": 0,
+   "what": "海沿いの瓦屋根の家並みを見下ろす珠洲市のカメラ。冒頭から約10秒、松の木と家並みの位置が1秒ごとに上下左右へ大きくずれる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 209056,
+   "camera": "テレビ局の情報カメラ（石川県珠洲市）",
+   "lat": 37.44,
+   "lng": 137.26,
+   "url": "https://www.youtube.com/watch?v=VG_cT8ATYd8&t=0s"
+  }
+ ],
+ "share": "2023年5月5日14時42分、能登で震度6強。珠洲の家並みを映すカメラは、画面ごと大きく揺さぶられた。"
+}

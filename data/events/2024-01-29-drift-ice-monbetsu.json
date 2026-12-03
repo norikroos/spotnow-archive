@@ -1,0 +1,28 @@
+{
+ "slug": "2024-01-29-drift-ice-monbetsu",
+ "date": "2024-01-29",
+ "title": "紋別の港の外が流氷で埋まる",
+ "category": "other",
+ "summary": "2024年は流氷の到来が早く、網走は1月22日、紋別は26日に接岸初日を迎えた。29日にはオホーツク海沿岸を流氷がびっしり覆い、紋別港のカメラにも沖まで白い氷が広がる様子が写った。",
+ "sources": [
+  "https://weathernews.jp/news/202401/290125/",
+  "https://www.data.jma.go.jp/abashiri/shosai/seaice_report/seaice_report2024-1.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "iDJe0Lf5wCQ",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【流氷タイムラプス】ライブカメラ紋別港(2024.01.29)　#ウェザーニュース #流氷",
+   "t": 0,
+   "url": "https://www.youtube.com/watch?v=iDJe0Lf5wCQ&t=0s",
+   "what": "防波堤の外の海が見渡すかぎり板状の流氷で埋まっている。1月29日の朝9時台から昼過ぎまでを早回しにしたもので、氷のすき間が開いたり閉じたりしながら動いていく",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 7200,
+   "camera": "ウェザーニュースのライブカメラ（北海道紋別市・紋別港）",
+   "lat": 44.35,
+   "lng": 143.37
+  }
+ ],
+ "share": "紋別港の外、海が一面の白。早く来た2024年の流氷が岸まで押し寄せた日。"
+}

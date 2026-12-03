@@ -1,0 +1,28 @@
+{
+ "slug": "2025-12-07-kilauea-v3cam-fountain",
+ "date": "2025-12-07",
+ "title": "キラウエアの溶岩噴泉が観測カメラをのみこむ",
+ "category": "volcano",
+ "summary": "ハワイのキラウエア火山では山頂火口で溶岩噴泉が繰り返し起きている。第38回となった現地時間12月6日（日本時間7日）は、斜めに噴き出す噴泉が高さ300mを超え、火口の縁にあった米地質調査所（USGS）の中継カメラV3が噴石と軽石に埋もれて壊れた。",
+ "sources": [
+  "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-december-6-2025-episode-38-kilauea-summit",
+  "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2025-12-06T19:49:52+00:00"
+ ],
+ "clips": [
+  {
+   "videoId": "H4uSfIYSrNw",
+   "channel": "USGS",
+   "videoTitle": "Lava fountain engulfs USGS HVO V3cam - December 6, 2025",
+   "t": 0,
+   "url": "https://www.youtube.com/watch?v=H4uSfIYSrNw&t=0s",
+   "what": "青空の下で灰色の噴煙が迫り、0:22ごろから赤い溶岩のしぶきと黒い噴石が画面を横切り始める。1:30ごろには赤く光る塊が降りそそぎ、1:48で映像が途切れて赤と橙の色だけになる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 169087,
+   "camera": "USGSハワイ火山観測所のV3カメラ（キラウエア山頂・ハレマウマウ火口南縁）",
+   "lat": 19.4,
+   "lng": -155.28
+  }
+ ],
+ "share": "火口の縁のカメラが、最後まで噴泉を撮り続けた2分間。キラウエアの第38回噴火。"
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "2023-04-12-kosa-nationwide",
+ "date": "2023-04-12",
+ "title": "黄砂が全国に、空がかすむ",
+ "category": "other",
+ "summary": "大陸で舞い上がった黄砂が上空の風に乗って日本へ流れ込み、12〜13日は西日本から北海道まで広い範囲で観測された。13日には東京でも、4月としては16年ぶりに黄砂が観測された。",
+ "sources": [
+  "https://www.data.jma.go.jp/fcd/yoho/data/hibiten/2023/2304.pdf",
+  "https://tenki.jp/past/2023/04/13/chart/"
+ ],
+ "clips": [
+  {
+   "videoId": "aIKAWhqc3gg",
+   "channel": "ウェザーニュース",
+   "videoTitle": "黄砂の飛来に要注意　黄砂ライブカメラ／@全国　2023年4月12日（水）",
+   "t": 420,
+   "url": "https://www.youtube.com/watch?v=aIKAWhqc3gg&t=420s",
+   "what": "各地のライブカメラと黄砂の予想図が順に切り替わる配信。0:07:00の山のカメラは山の輪郭が灰色ににじみ、空との境目がぼやけている。0:08:00の黄砂飛来予想図では日本列島の大半が色で塗られている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 32145,
+   "camera": "ウェザーニュースの全国のライブカメラ（切り替え）"
+  }
+ ],
+ "share": "空が白っぽいのは雲じゃなく黄砂。2023年4月、北海道までかすんだ2日間。"
+}

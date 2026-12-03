@@ -1,0 +1,28 @@
+{
+ "slug": "2024-02-17-h3-tf2-launch",
+ "date": "2024-02-17",
+ "title": "H3ロケット2号機、打ち上げ成功",
+ "category": "other",
+ "summary": "前年3月の1号機は第2段エンジンが着火せず失敗した。2号機は2月17日朝に種子島宇宙センターから打ち上げられ、第2段も正常に燃焼して小型衛星2基を軌道に投入した。日本の新しい主力ロケットの立て直しを示した打ち上げとなった。",
+ "sources": [
+  "https://www.mext.go.jp/b_menu/daijin/detail/mext_00464.html",
+  "https://scienceportal.jst.go.jp/explore/review/20240219_e01/"
+ ],
+ "clips": [
+  {
+   "videoId": "VtsUTvZRcJM",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "H3ロケット試験機2号機打上げライブ中継",
+   "t": 4940,
+   "url": "https://www.youtube.com/watch?v=VtsUTvZRcJM&t=4940s",
+   "what": "海を背にした発射台のH3。1:22:50ごろ点火の炎、1:23:00から白い煙を引いて上昇し、1:24過ぎには雲の上へ小さくなっていく。1:25:40からは飛行経路の図",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 1391174,
+   "camera": "JAXA公式中継（種子島宇宙センター・吉信射点）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "1号機の失敗から1年。H3が種子島の海の上を一直線に昇っていった朝。"
+}

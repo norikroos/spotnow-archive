@@ -1,0 +1,28 @@
+{
+ "slug": "2023-12-19-iceland-sundhnukur-eruption",
+ "date": "2023-12-19",
+ "title": "アイスランド、グリンダヴィーク近くで割れ目噴火",
+ "category": "volcano",
+ "summary": "地震と地盤の沈下で住民が避難していたアイスランド南西部のグリンダヴィーク近くで、現地時間12月18日午後10時17分（日本時間19日朝）に噴火が始まった。長さ約4kmの割れ目から溶岩が壁のように噴き上がり、その夜のうちに勢いは弱まっていった。",
+ "sources": [
+  "https://www.npr.org/2023/12/18/1220183273/a-volcano-in-iceland-erupts-weeks-after-thousands-were-evacuated-from-a-nearby-t",
+  "https://discovermagazine.com/planet-earth/after-weeks-of-waiting-an-eruption-has-finally-started-in-iceland"
+ ],
+ "clips": [
+  {
+   "videoId": "QcxaqCIon_Y",
+   "channel": "Live from Iceland",
+   "videoTitle": "The start of the Grindavík 2023 eruption - Live from Iceland",
+   "t": 0,
+   "url": "https://www.youtube.com/watch?v=QcxaqCIon_Y&t=0s",
+   "what": "雪の丘の向こうがオレンジ色に光り始め（0:10〜0:30）、0:40からは夜空に溶岩が噴き上がる。5分ごろには割れ目に沿って何本もの溶岩の噴水が横一列に並ぶ",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 137192,
+   "camera": "Live from Iceland の定点カメラ（アイスランド・レイキャネス半島）",
+   "lat": 63.88,
+   "lng": -22.42
+  }
+ ],
+ "share": "雪原の向こうが急に光った。アイスランドで溶岩の壁が立ち上がった夜。"
+}

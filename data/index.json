@@ -1,5 +1,5 @@
 {
- "count": 36,
+ "count": 44,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -58,6 +58,14 @@
    "clips": 1
   },
   {
+   "slug": "2025-12-07-kilauea-v3cam-fountain",
+   "date": "2025-12-07",
+   "title": "キラウエアの溶岩噴泉が観測カメラをのみこむ",
+   "category": "volcano",
+   "share": "火口の縁のカメラが、最後まで噴泉を撮り続けた2分間。キラウエアの第38回噴火。",
+   "clips": 1
+  },
+  {
    "slug": "2025-11-28-ueno-ginkgo",
    "date": "2025-11-28",
    "title": "上野公園のイチョウが黄金色に",
@@ -106,6 +114,14 @@
    "clips": 1
   },
   {
+   "slug": "2025-06-29-h2a-f50-final-launch",
+   "date": "2025-06-29",
+   "title": "H-IIAロケット、最終50号機の打ち上げ",
+   "category": "other",
+   "share": "24年間飛び続けたH-IIA、最後の1機。真夜中の種子島を照らして去っていった。",
+   "clips": 1
+  },
+  {
    "slug": "2025-02-12-kasagumo-tsurushigumo",
    "date": "2025-02-12",
    "title": "富士山に笠雲とつるし雲",
@@ -128,6 +144,14 @@
    "category": "sunrise",
    "share": "2025年の初日の出を、精進湖の富士山と犬吠埼の海から。どちらも晴れた元日の朝。",
    "clips": 2
+  },
+  {
+   "slug": "2025-01-01-times-square-ball-drop",
+   "date": "2025-01-01",
+   "title": "タイムズスクエアのボールドロップで2025年へ",
+   "category": "crowd",
+   "share": "日本の元日午後2時、ニューヨークは年越しの瞬間。雨のタイムズスクエアに紙吹雪。",
+   "clips": 1
   },
   {
    "slug": "2025-01-01-tocho-countdown",
@@ -210,6 +234,14 @@
    "clips": 1
   },
   {
+   "slug": "2024-07-11-shiretoko-bear-camera",
+   "date": "2024-07-11",
+   "title": "知床の森のカメラにヒグマが体当たり",
+   "category": "other",
+   "share": "人の入れない知床の森で、ヒグマがカメラの真下へ。画面いっぱいの黒い毛並み。",
+   "clips": 1
+  },
+  {
    "slug": "2024-05-11-aurora-hokkaido",
    "date": "2024-05-11",
    "title": "北海道で低緯度オーロラ",
@@ -234,6 +266,14 @@
    "clips": 1
   },
   {
+   "slug": "2024-02-17-h3-tf2-launch",
+   "date": "2024-02-17",
+   "title": "H3ロケット2号機、打ち上げ成功",
+   "category": "other",
+   "share": "1号機の失敗から1年。H3が種子島の海の上を一直線に昇っていった朝。",
+   "clips": 1
+  },
+  {
    "slug": "2024-02-14-sakurajima-eruption",
    "date": "2024-02-14",
    "title": "桜島で噴煙5000mの爆発",
@@ -248,6 +288,14 @@
    "category": "snow",
    "share": "都心で積雪8cm。2024年2月5日、首都高と河口湖が白く変わっていく一日。",
    "clips": 2
+  },
+  {
+   "slug": "2024-01-29-drift-ice-monbetsu",
+   "date": "2024-01-29",
+   "title": "紋別の港の外が流氷で埋まる",
+   "category": "other",
+   "share": "紋別港の外、海が一面の白。早く来た2024年の流氷が岸まで押し寄せた日。",
+   "clips": 1
   },
   {
    "slug": "2024-01-25-pearl-fuji-wolf-moon",
@@ -266,6 +314,14 @@
    "clips": 1
   },
   {
+   "slug": "2023-12-19-iceland-sundhnukur-eruption",
+   "date": "2023-12-19",
+   "title": "アイスランド、グリンダヴィーク近くで割れ目噴火",
+   "category": "volcano",
+   "share": "雪原の向こうが急に光った。アイスランドで溶岩の壁が立ち上がった夜。",
+   "clips": 1
+  },
+  {
    "slug": "2023-10-05-fuji-first-snow",
    "date": "2023-10-05",
    "title": "富士山が初冠雪（2023年）",
@@ -279,6 +335,14 @@
    "title": "南の島で部分日食",
    "category": "eclipse",
    "share": "2023年4月20日、石垣島の太陽が欠けた。国立天文台の中継で見る部分日食。",
+   "clips": 1
+  },
+  {
+   "slug": "2023-04-12-kosa-nationwide",
+   "date": "2023-04-12",
+   "title": "黄砂が全国に、空がかすむ",
+   "category": "other",
+   "share": "空が白っぽいのは雲じゃなく黄砂。2023年4月、北海道までかすんだ2日間。",
    "clips": 1
   },
   {

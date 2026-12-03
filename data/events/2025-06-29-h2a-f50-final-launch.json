@@ -1,0 +1,28 @@
+{
+ "slug": "2025-06-29-h2a-f50-final-launch",
+ "date": "2025-06-29",
+ "title": "H-IIAロケット、最終50号機の打ち上げ",
+ "category": "other",
+ "summary": "2001年から日本の衛星を運んできたH-IIAが、50号機で最後の飛行を迎えた。6月29日午前1時33分に種子島から打ち上げられ、温室効果ガスと水循環を観測する衛星「いぶきGW」を軌道に投入した。50機中49機が成功という記録で運用を終えた。",
+ "sources": [
+  "https://weathernews.jp/news/202506/290076/",
+  "https://www.mhi.com/jp/products/space/archive_h2af50.html"
+ ],
+ "clips": [
+  {
+   "videoId": "MZopG-xQN1s",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "温室効果ガス・水循環観測技術衛星（GOSAT-GW）／H-IIAロケット50号機打上げライブ中継",
+   "t": 3450,
+   "url": "https://www.youtube.com/watch?v=MZopG-xQN1s&t=3450s",
+   "what": "夜の発射台にライトアップされたH-IIA。0:58:00に点火で画面が真っ白に光り、そのあと夜空を斜めに昇る炎が1:00ごろまで小さな光点になるまで追える",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 309785,
+   "camera": "JAXA公式中継（種子島宇宙センター・吉信射点）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "24年間飛び続けたH-IIA、最後の1機。真夜中の種子島を照らして去っていった。"
+}

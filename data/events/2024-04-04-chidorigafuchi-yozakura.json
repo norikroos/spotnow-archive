@@ -1,0 +1,28 @@
+{
+ "slug": "2024-04-04-chidorigafuchi-yozakura",
+ "date": "2024-04-04",
+ "title": "東京で満開発表、千鳥ヶ淵の夜桜",
+ "category": "sakura",
+ "summary": "東京管区気象台はこの日、靖国神社の標本木で桜の満開を発表しました。平年より4日遅く、前年より13日遅い満開です。すぐ近くの千鳥ヶ淵では、お濠に張り出した桜がライトアップされ、水面に映りました。",
+ "sources": [
+  "https://www.data.jma.go.jp/tokyo/shosai/kanyoho/sakura/sakura.html",
+  "https://weathernews.jp/news/202404/040105/"
+ ],
+ "clips": [
+  {
+   "videoId": "e_kBdsuY98U",
+   "channel": "ウェザーニュース",
+   "videoTitle": "🌸夜桜ライブカメラ🌸本日、東京桜満開発表🌸千鳥ヶ淵 さくらまつり　2024年4月4日(木)",
+   "t": 2000,
+   "url": "https://www.youtube.com/watch?v=e_kBdsuY98U&t=2000s",
+   "what": "夕暮れのお濠にボートが浮かび、ライトアップが灯って満開の桜が水面に映りはじめる。0:47以降は夜桜",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 12682,
+   "camera": "千代田区観光協会提供のカメラ（千鳥ヶ淵、東京都千代田区）",
+   "lat": 35.692,
+   "lng": 139.746
+  }
+ ],
+ "share": "満開発表の日の夕方、千鳥ヶ淵の桜に明かりが灯る。2024年4月4日。"
+}

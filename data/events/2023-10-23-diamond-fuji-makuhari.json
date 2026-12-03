@@ -1,0 +1,28 @@
+{
+ "slug": "2023-10-23-diamond-fuji-makuhari",
+ "date": "2023-10-23",
+ "title": "幕張から東京湾越しのダイヤモンド富士",
+ "category": "diamond-fuji",
+ "summary": "千葉県の東京湾岸では、10月下旬と2月中旬に夕日が富士山頂に沈むダイヤモンド富士が見られます。この日は幕張から晴れて、海の向こうの富士山の頂に太陽が重なりました。",
+ "sources": [
+  "https://maruchiba.jp/feature/detail_90.html",
+  "https://www.youtube.com/watch?v=xk6q_ASD5xc"
+ ],
+ "clips": [
+  {
+   "videoId": "xk6q_ASD5xc",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【夕日LIVE】ダイヤモンド富士ライブカメラ／千葉県幕張より 2023.10.23(月)16:30〜",
+   "t": 1190,
+   "url": "https://www.youtube.com/watch?v=xk6q_ASD5xc&t=1190s",
+   "what": "望遠で太陽が富士山の頂上に重なって光り、0:20:50ごろ山頂の一点だけが輝く。その後は夕焼けの東京湾と富士山のシルエット",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 4866,
+   "camera": "ウェザーニュースのお天気カメラ（千葉市美浜区・幕張）",
+   "lat": 35.65,
+   "lng": 140.04
+  }
+ ],
+ "share": "東京湾の向こう、夕日が富士山の頂にぴたり。2023年10月23日、幕張から。"
+}

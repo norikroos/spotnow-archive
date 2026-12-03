@@ -1,0 +1,28 @@
+{
+ "slug": "2025-03-17-pearl-beni-fuji-yamanakako",
+ "date": "2025-03-17",
+ "title": "朝の紅富士と山頂に沈む月が重なる",
+ "category": "diamond-fuji",
+ "summary": "山中湖のライブカメラで、明け方に西へ沈む月が富士山頂に重なるパール富士と、朝日で山肌が赤く染まる紅富士が同時に映りました。2つが重なる場面はめったに見られません。",
+ "sources": [
+  "https://www.nao.ac.jp/astro/sky/2025/03.html",
+  "https://www.youtube.com/watch?v=nNT6LeoBSwk"
+ ],
+ "clips": [
+  {
+   "videoId": "nNT6LeoBSwk",
+   "channel": "【KTV】ケーブルテレビ河口湖",
+   "videoTitle": "パール紅富士 in 山中湖 -Pearl and Red Fuji in yamanakako-",
+   "t": 120,
+   "url": "https://www.youtube.com/watch?v=nNT6LeoBSwk&t=120s",
+   "what": "朝日で桃色に染まった富士山の頂上すぐ上に白い月が浮かび、2:40ごろにかけて山頂へ近づいていく",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 3533,
+   "camera": "ケーブルテレビ河口湖のライブカメラ（山梨県山中湖村）",
+   "lat": 35.42,
+   "lng": 138.87
+  }
+ ],
+ "share": "赤く染まる富士山の頂に、沈む月がちょこん。2025年3月17日、山中湖の朝。"
+}

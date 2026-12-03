@@ -1,0 +1,27 @@
+{
+ "slug": "2021-02-22-diamond-fuji-yamanakako",
+ "date": "2021-02-22",
+ "title": "富士山の日直前、山中湖のダイヤモンド富士",
+ "category": "diamond-fuji",
+ "summary": "2月23日の「富士山の日」を前に、山中湖から夕日が富士山頂に沈むダイヤモンド富士がテレビで生中継されました。雲のない空で太陽が山頂に重なり、湖面に光の帯が伸びました。",
+ "sources": [
+  "https://www.youtube.com/watch?v=AhsNyFcks_A"
+ ],
+ "clips": [
+  {
+   "videoId": "AhsNyFcks_A",
+   "channel": "YBS山梨放送 公式チャンネル",
+   "videoTitle": "「これが100万点のダイヤモンド富士」　富士山の日直前！中継アーカイブ",
+   "t": 50,
+   "url": "https://www.youtube.com/watch?v=AhsNyFcks_A&t=50s",
+   "what": "太陽が富士山頂のすぐ上で強く輝き、湖面に光の道が伸びる。2:50〜3:40ごろ山頂に沈み込んでいく",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 3860,
+   "camera": "山梨放送の中継カメラ（山梨県山中湖村）",
+   "lat": 35.42,
+   "lng": 138.87
+  }
+ ],
+ "share": "湖に光の道、山頂にダイヤモンド。2021年2月22日、山中湖からの生中継。"
+}

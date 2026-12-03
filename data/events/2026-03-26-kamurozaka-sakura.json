@@ -1,0 +1,28 @@
+{
+ "slug": "2026-03-26-kamurozaka-sakura",
+ "date": "2026-03-26",
+ "title": "かむろ坂の桜のトンネル",
+ "category": "sakura",
+ "summary": "2026年の東京は3月19日に平年より5日早く開花し、1週間ほどで各地の桜が見頃に近づきました。品川区のかむろ坂では、坂道の両側から枝が覆いかぶさる桜のトンネルが中継されました。",
+ "sources": [
+  "https://weathernews.jp/news/202603/180056/",
+  "https://weathernews.jp/news/202603/280136/"
+ ],
+ "clips": [
+  {
+   "videoId": "K5ODG0vxFhI",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【ライブ】東京・かむろ坂の桜🌸  リアルタイム花見を一緒に！【LIVE】(2026年3月26日) ANN/テレ朝",
+   "t": 660,
+   "url": "https://www.youtube.com/watch?v=K5ODG0vxFhI&t=660s",
+   "what": "坂道の両側の桜が頭上で重なり、車が行き交う通りが花のトンネルになっている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 1744,
+   "camera": "テレビ朝日の中継カメラ（かむろ坂、東京都品川区）",
+   "lat": 35.616,
+   "lng": 139.712
+  }
+ ],
+ "share": "坂道を覆う桜のトンネル。2026年3月26日、品川・かむろ坂。"
+}

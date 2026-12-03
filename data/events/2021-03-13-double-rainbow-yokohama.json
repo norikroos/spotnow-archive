@@ -1,0 +1,27 @@
+{
+ "slug": "2021-03-13-double-rainbow-yokohama",
+ "date": "2021-03-13",
+ "title": "豪雨のあと、みなとみらいに虹",
+ "category": "other",
+ "summary": "この日の横浜は午後から大雨となり、大雨と洪水の警報が出ました。夕方には雨が上がり、日没前の強い西日でみなとみらいの空に虹がかかり、外側に薄い副虹も見えました。",
+ "sources": [
+  "https://www.youtube.com/watch?v=u91pP9i_eMI"
+ ],
+ "clips": [
+  {
+   "videoId": "u91pP9i_eMI",
+   "channel": "横浜汽車道ライブカメラ /Live Cam Yokohama Japan",
+   "videoTitle": "豪雨の後の夕方に二重の虹が出現　2021年3月13日",
+   "t": 360,
+   "url": "https://www.youtube.com/watch?v=u91pP9i_eMI&t=360s",
+   "what": "夕日に染まるビル群の右手に虹が立ち、6:00〜7:00ごろ最も濃くなる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 2860,
+   "camera": "汽車道を見下ろすライブカメラ（横浜市中区）",
+   "lat": 35.452,
+   "lng": 139.635
+  }
+ ],
+ "share": "豪雨のあとの夕方、みなとみらいに虹が立つ。2021年3月13日の横浜。"
+}

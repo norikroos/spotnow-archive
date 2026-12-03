@@ -1,0 +1,28 @@
+{
+ "slug": "2025-02-19-diamond-fuji-makuhari",
+ "date": "2025-02-19",
+ "title": "冬の幕張、夕日が富士山に沈む",
+ "category": "diamond-fuji",
+ "summary": "秋に続いて2月にも、幕張周辺では夕日が富士山頂付近に沈みます。この日は雲が多めでしたが、日没前に雲が切れ、太陽が富士山の稜線に沈んでいく様子が映りました。",
+ "sources": [
+  "https://maruchiba.jp/feature/detail_90.html",
+  "https://www.youtube.com/watch?v=jfOIBEwTm30"
+ ],
+ "clips": [
+  {
+   "videoId": "jfOIBEwTm30",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブ】#ダイヤモンド富士   ／千葉県千葉市美浜区 ウェザーニュースお天気カメラ 2025年2月19日",
+   "t": 5440,
+   "url": "https://www.youtube.com/watch?v=jfOIBEwTm30&t=5440s",
+   "what": "雲の切れ間から現れた太陽が富士山の右肩の稜線にかかり、1:32ごろまでに沈みきって富士山のシルエットが残る",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 3650,
+   "camera": "ウェザーニュースのお天気カメラ（千葉市美浜区・幕張）",
+   "lat": 35.65,
+   "lng": 140.04
+  }
+ ],
+ "share": "雲が切れた最後の数分、太陽が富士山の稜線に溶けていく。2025年2月19日、幕張から。"
+}

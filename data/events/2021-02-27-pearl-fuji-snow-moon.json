@@ -1,0 +1,26 @@
+{
+ "slug": "2021-02-27-pearl-fuji-snow-moon",
+ "date": "2021-02-27",
+ "title": "スノームーンが富士山頂から昇るパール富士",
+ "category": "diamond-fuji",
+ "summary": "2月の満月「スノームーン」の夜、月が富士山の山頂から昇るパール富士がライブで中継されました。山頂の稜線が明るく縁どられたあと、満月が頂上からゆっくり姿を現します。",
+ "sources": [
+  "https://www.nao.ac.jp/astro/sky/2021/02.html",
+  "https://www.youtube.com/watch?v=WO1wnzzQcmw"
+ ],
+ "clips": [
+  {
+   "videoId": "WO1wnzzQcmw",
+   "channel": "ウェザーニュース",
+   "videoTitle": "終了しました【2月満月】スノームーンでパール富士ライブカメラ",
+   "t": 2650,
+   "url": "https://www.youtube.com/watch?v=WO1wnzzQcmw&t=2650s",
+   "what": "山頂の稜線が光り、0:44:30ごろから満月が頂上の真上に顔を出して、0:47ごろ丸く昇りきる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 100794,
+   "camera": "富士山の西側から山頂を望むウェザーニュースのカメラ"
+  }
+ ],
+ "share": "満月が富士山のてっぺんから昇ってくる。2021年2月27日、スノームーンのパール富士。"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "2025-07-24-kage-fuji-summit",
+ "date": "2025-07-24",
+ "title": "富士山頂のカメラが捉えた影富士",
+ "category": "fuji",
+ "summary": "夏の観測期間中、富士山頂の旧測候所に置かれたカメラが、日の出直後に西の空へ伸びる富士山自身の影「影富士」を映しました。朝焼けの帯の下に三角形の影がくっきり浮かび、日が高くなるにつれて短く薄れていきます。",
+ "sources": [
+  "https://npofuji3776.org",
+  "https://www.youtube.com/watch?v=U2cgCIe603o"
+ ],
+ "clips": [
+  {
+   "videoId": "U2cgCIe603o",
+   "channel": "富士山ライブカメラ　by 認定NPO法人富士山測候所を活用する会",
+   "videoTitle": "2025年7月24日の西向きカメラ　影富士の映像です（5分Ver.）",
+   "t": 80,
+   "url": "https://www.youtube.com/watch?v=U2cgCIe603o&t=80s",
+   "what": "朝焼けの帯の下、雲海の上に三角形の富士山の影が現れ、2:00〜3:00ごろ最もはっきりする。その後は徐々に薄れる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 50,
+   "camera": "富士山測候所を活用する会の山頂西向きカメラ（富士山頂）",
+   "lat": 35.36,
+   "lng": 138.73
+  }
+ ],
+ "share": "富士山のてっぺんから見る、富士山自身の影。2025年7月24日の朝。"
+}

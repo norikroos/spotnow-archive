@@ -1,5 +1,5 @@
 {
- "count": 85,
+ "count": 98,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -122,11 +122,27 @@
    "clips": 1
   },
   {
+   "slug": "2026-04-27-double-rainbow-tokyo",
+   "date": "2026-04-27",
+   "title": "東京の空に二重の虹",
+   "category": "other",
+   "share": "雨上がり、スカイツリーの隣に二重の虹。2026年4月27日の東京。",
+   "clips": 1
+  },
+  {
    "slug": "2026-04-02-artemis2-launch",
    "date": "2026-04-02",
    "title": "アルテミス2号、4人を乗せて月へ",
    "category": "other",
    "share": "半世紀ぶりに人が月へ向かう。4人を乗せたアルテミス2号の打ち上げ。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-03-26-kamurozaka-sakura",
+   "date": "2026-03-26",
+   "title": "かむろ坂の桜のトンネル",
+   "category": "sakura",
+   "share": "坂道を覆う桜のトンネル。2026年3月26日、品川・かむろ坂。",
    "clips": 1
   },
   {
@@ -306,6 +322,14 @@
    "clips": 1
   },
   {
+   "slug": "2025-07-24-kage-fuji-summit",
+   "date": "2025-07-24",
+   "title": "富士山頂のカメラが捉えた影富士",
+   "category": "fuji",
+   "share": "富士山のてっぺんから見る、富士山自身の影。2025年7月24日の朝。",
+   "clips": 1
+  },
+  {
    "slug": "2025-07-07-tokara-swarm",
    "date": "2025-07-07",
    "title": "トカラ列島の群発地震と悪石島の港",
@@ -319,6 +343,22 @@
    "title": "H-IIAロケット、最終50号機の打ち上げ",
    "category": "other",
    "share": "24年間飛び続けたH-IIA、最後の1機。真夜中の種子島を照らして去っていった。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-03-17-pearl-beni-fuji-yamanakako",
+   "date": "2025-03-17",
+   "title": "朝の紅富士と山頂に沈む月が重なる",
+   "category": "diamond-fuji",
+   "share": "赤く染まる富士山の頂に、沈む月がちょこん。2025年3月17日、山中湖の朝。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-02-19-diamond-fuji-makuhari",
+   "date": "2025-02-19",
+   "title": "冬の幕張、夕日が富士山に沈む",
+   "category": "diamond-fuji",
+   "share": "雲が切れた最後の数分、太陽が富士山の稜線に溶けていく。2025年2月19日、幕張から。",
    "clips": 1
   },
   {
@@ -514,6 +554,14 @@
    "clips": 2
   },
   {
+   "slug": "2024-04-04-chidorigafuchi-yozakura",
+   "date": "2024-04-04",
+   "title": "東京で満開発表、千鳥ヶ淵の夜桜",
+   "category": "sakura",
+   "share": "満開発表の日の夕方、千鳥ヶ淵の桜に明かりが灯る。2024年4月4日。",
+   "clips": 1
+  },
+  {
    "slug": "2024-02-17-h3-tf2-launch",
    "date": "2024-02-17",
    "title": "H3ロケット2号機、打ち上げ成功",
@@ -578,6 +626,14 @@
    "clips": 1
   },
   {
+   "slug": "2023-10-23-diamond-fuji-makuhari",
+   "date": "2023-10-23",
+   "title": "幕張から東京湾越しのダイヤモンド富士",
+   "category": "diamond-fuji",
+   "share": "東京湾の向こう、夕日が富士山の頂にぴたり。2023年10月23日、幕張から。",
+   "clips": 1
+  },
+  {
    "slug": "2023-10-15-us-annular-solar-eclipse",
    "date": "2023-10-15",
    "title": "米国を横断した金環日食",
@@ -618,6 +674,14 @@
    "clips": 1
   },
   {
+   "slug": "2023-03-24-sumidagawa-sakura",
+   "date": "2023-03-24",
+   "title": "満開の隅田川の桜並木",
+   "category": "sakura",
+   "share": "全国トップで満開になった東京、隅田川の桜並木。2023年3月24日。",
+   "clips": 1
+  },
+  {
    "slug": "2023-01-25-snow-kyoto",
    "date": "2023-01-25",
    "title": "最強寒波で京都が雪化粧",
@@ -631,6 +695,14 @@
    "title": "ロンドンの年越し花火、3年ぶりに観客の前で",
    "category": "crowd",
    "share": "観客が3年ぶりにテムズ川沿いへ。2023年を迎えたロンドンの花火。",
+   "clips": 1
+  },
+  {
+   "slug": "2022-11-26-jingu-gaien-ginkgo-lightup",
+   "date": "2022-11-26",
+   "title": "神宮外苑のイチョウ並木、ライトアップ初日",
+   "category": "other",
+   "share": "黄金色のイチョウ並木に明かりが灯る。2022年11月26日、神宮外苑。",
    "clips": 1
   },
   {
@@ -658,6 +730,14 @@
    "clips": 1
   },
   {
+   "slug": "2021-11-19-beni-fuji-kawaguchiko",
+   "date": "2021-11-19",
+   "title": "夕日に染まる紅富士と真っ赤な夕焼け",
+   "category": "fuji",
+   "share": "夕日を受けて富士山が真っ赤に。2021年11月19日、富士五湖のライブカメラから。",
+   "clips": 1
+  },
+  {
    "slug": "2021-11-19-partial-lunar-eclipse",
    "date": "2021-11-19",
    "title": "ほぼ皆既の部分月食",
@@ -679,6 +759,30 @@
    "title": "スーパームーンの皆既月食",
    "category": "eclipse",
    "share": "2021年いちばん大きな満月が、地球の影で赤く染まった。釧路の望遠鏡がとらえた皆既月食。",
+   "clips": 1
+  },
+  {
+   "slug": "2021-03-13-double-rainbow-yokohama",
+   "date": "2021-03-13",
+   "title": "豪雨のあと、みなとみらいに虹",
+   "category": "other",
+   "share": "豪雨のあとの夕方、みなとみらいに虹が立つ。2021年3月13日の横浜。",
+   "clips": 1
+  },
+  {
+   "slug": "2021-02-27-pearl-fuji-snow-moon",
+   "date": "2021-02-27",
+   "title": "スノームーンが富士山頂から昇るパール富士",
+   "category": "diamond-fuji",
+   "share": "満月が富士山のてっぺんから昇ってくる。2021年2月27日、スノームーンのパール富士。",
+   "clips": 1
+  },
+  {
+   "slug": "2021-02-22-diamond-fuji-yamanakako",
+   "date": "2021-02-22",
+   "title": "富士山の日直前、山中湖のダイヤモンド富士",
+   "category": "diamond-fuji",
+   "share": "湖に光の道、山頂にダイヤモンド。2021年2月22日、山中湖からの生中継。",
    "clips": 1
   }
  ]

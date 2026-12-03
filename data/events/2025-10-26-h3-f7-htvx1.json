@@ -1,0 +1,28 @@
+{
+ "slug": "2025-10-26-h3-f7-htvx1",
+ "date": "2025-10-26",
+ "title": "H3ロケット7号機、新型補給機HTV-X1を打ち上げ",
+ "category": "other",
+ "summary": "9時0分15秒、固体ロケットブースタ4本の「24形態」で初めて飛んだH3ロケット7号機が、国際宇宙ステーションへ向かう新型補給機HTV-X1を打ち上げた。約14分後に分離した。",
+ "sources": [
+  "https://global.jaxa.jp/press/2025/10/20251026-1_e.html",
+  "https://scienceportal.jst.go.jp/newsflash/20251027_n01/"
+ ],
+ "clips": [
+  {
+   "videoId": "ljdP_M5k_-g",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "新型宇宙ステーション補給機1号機（HTV-X1）／H3ロケット7号機打上げライブ中継",
+   "t": 3435,
+   "url": "https://www.youtube.com/watch?v=ljdP_M5k_-g&t=3435s",
+   "what": "点火。ブースタ4本の炎が噴き出し、続いて青空に白い航跡を引いて上昇していく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 303815,
+   "camera": "種子島宇宙センター 吉信射点（鹿児島県南種子町）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "ブースタ4本のH3が初飛行。新型補給機HTV-Xを載せ、青空を上る。"
+}

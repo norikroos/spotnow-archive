@@ -1,0 +1,28 @@
+{
+ "slug": "2026-10-20-h3-f10-mmx",
+ "date": "2026-10-20",
+ "title": "H3ロケット10号機、火星衛星探査機MMXを打ち上げ",
+ "category": "other",
+ "summary": "4時41分3秒、火星の衛星フォボスから試料を持ち帰る探査機MMXを載せたH3ロケット10号機が打ち上げられた。約1時間11分後にMMXを分離し、H3として初めて火星へ向かう軌道に投入した。",
+ "sources": [
+  "https://space-connect.jp/mmx-h3f10-launch/",
+  "https://kumanichi.com/articles/2048396"
+ ],
+ "clips": [
+  {
+   "videoId": "sZGyK9jfoy4",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "火星衛星探査機(MMX)/H3ロケット10号機打上げライブ中継",
+   "t": 3455,
+   "url": "https://www.youtube.com/watch?v=sZGyK9jfoy4&t=3455s",
+   "what": "夜明け前の射点で点火。炎の光が広がり、機体が闇の空へ上っていく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 594425,
+   "camera": "種子島宇宙センター 吉信射点（鹿児島県南種子町）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "火星の衛星へ向かう旅の始まり。夜明け前の種子島からMMXを載せたH3が上がる。"
+}

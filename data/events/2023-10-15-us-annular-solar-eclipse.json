@@ -1,0 +1,27 @@
+{
+ "slug": "2023-10-15-us-annular-solar-eclipse",
+ "date": "2023-10-15",
+ "title": "米国を横断した金環日食",
+ "category": "eclipse",
+ "summary": "10月14日（日本時間15日未明）、オレゴン州からテキサス州へ金環日食の帯が横断した。ニューメキシコ州アルバカーキでは、太陽が細い光の輪になった。",
+ "sources": [
+  "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2023/"
+ ],
+ "clips": [
+  {
+   "videoId": "LlY79zjud-Q",
+   "channel": "NASA",
+   "videoTitle": "The Ring of Fire: 2023 Annular Solar Eclipse (Official NASA Broadcast)",
+   "t": 4040,
+   "url": "https://www.youtube.com/watch?v=LlY79zjud-Q&t=4040s",
+   "what": "アルバカーキからの望遠鏡映像。太陽がきれいな光の輪になっている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 8968721,
+   "camera": "NASA中継のアルバカーキのカメラ（米国ニューメキシコ州）",
+   "lat": 35.08,
+   "lng": -106.65
+  }
+ ],
+ "share": "太陽が「火の輪」に。アルバカーキからNASAが中継した2023年10月の金環日食。"
+}

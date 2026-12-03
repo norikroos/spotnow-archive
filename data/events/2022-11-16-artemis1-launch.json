@@ -1,0 +1,27 @@
+{
+ "slug": "2022-11-16-artemis1-launch",
+ "date": "2022-11-16",
+ "title": "アルテミス1号、SLSの初打ち上げ",
+ "category": "other",
+ "summary": "米東部時間11月16日午前1時47分（日本時間15時47分）、NASAの新型ロケットSLSが無人のオリオン宇宙船を載せて初めて打ち上げられた。人を再び月へ送るアルテミス計画の最初の飛行試験だった。",
+ "sources": [
+  "https://www.nationalgeographic.com/magazine/article/nasas-artemis-i-mission-launches-new-era-of-lunar-exploration"
+ ],
+ "clips": [
+  {
+   "videoId": "CMLD0Lp0JBg",
+   "channel": "NASA",
+   "videoTitle": "Artemis I Launch to the Moon (Official NASA Broadcast) - Nov. 16, 2022",
+   "t": 11820,
+   "url": "https://www.youtube.com/watch?v=CMLD0Lp0JBg&t=11820s",
+   "what": "夜の発射台でSLSが点火。画面が真っ白に光り、炎の柱が夜空へ上っていく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 11447641,
+   "camera": "ケネディ宇宙センター 39B射点（米国フロリダ州）",
+   "lat": 28.63,
+   "lng": -80.62
+  }
+ ],
+ "share": "夜のフロリダが真昼のように光った。月へ向かう新型ロケットSLSの初打ち上げ。"
+}

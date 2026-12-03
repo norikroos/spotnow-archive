@@ -1,0 +1,28 @@
+{
+ "slug": "2021-11-09-epsilon-f5",
+ "date": "2021-11-09",
+ "title": "イプシロンロケット5号機、小型衛星9基を投入",
+ "category": "other",
+ "summary": "9時55分16秒、内之浦宇宙空間観測所からイプシロンロケット5号機が打ち上げられ、高専や大学、企業の超小型衛星を含む9基をすべて軌道に投入した。3度の延期を経ての打ち上げで、イプシロンは5回連続の成功となった。",
+ "sources": [
+  "https://scienceportal.jst.go.jp/newsflash/20211109_n01/",
+  "https://www8.cao.go.jp/space/pdf/danwa/211109_1danwa.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "WtF378ZFyzM",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "革新的衛星技術実証２号機／イプシロンロケット５号機打上げライブ中継・LIVE: Launch of the Epsilon-5 with Innovative Satellite Technology Demonstration-2",
+   "t": 2430,
+   "url": "https://www.youtube.com/watch?v=WtF378ZFyzM&t=2430s",
+   "what": "山あいの発射台から赤い機体が白煙を噴いて離昇し、「LIFTOFF」の表示とともに上昇していく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 684891,
+   "camera": "内之浦宇宙空間観測所（鹿児島県肝付町）",
+   "lat": 31.25,
+   "lng": 131.08
+  }
+ ],
+ "share": "山あいの発射台から小型衛星9基を宇宙へ。内之浦から上がるイプシロン5号機。"
+}

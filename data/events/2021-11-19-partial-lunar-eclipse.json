@@ -1,0 +1,28 @@
+{
+ "slug": "2021-11-19-partial-lunar-eclipse",
+ "date": "2021-11-19",
+ "title": "ほぼ皆既の部分月食",
+ "category": "eclipse",
+ "summary": "月の直径の97.8%が地球の影に入る「ほぼ皆既」の部分月食。多くの地域で月が欠けた状態で昇り、最大は18時3分ごろだった。",
+ "sources": [
+  "https://www.nao.ac.jp/contents/astro/sky/2021/11/luna-eclipse-factsheet-v2.pdf",
+  "https://scienceportal.jst.go.jp/newsflash/20211115_n01/"
+ ],
+ "clips": [
+  {
+   "videoId": "mwrKHHRLxkk",
+   "channel": "国立天文台 (NAOJ)",
+   "videoTitle": "【ライブ配信】部分月食（2021年11月19日）",
+   "t": 6500,
+   "url": "https://www.youtube.com/watch?v=mwrKHHRLxkk&t=6500s",
+   "what": "17時46分ごろ。赤く染まった月の縁が、わずかに明るく残っている",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 304319,
+   "camera": "国立天文台の配信カメラ",
+   "lat": null,
+   "lng": null
+  }
+ ],
+ "share": "月の97.8%が影に入った「ほぼ皆既」。赤い月の端だけが細く光る、2021年11月の部分月食。"
+}

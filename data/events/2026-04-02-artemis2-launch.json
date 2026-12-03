@@ -1,0 +1,28 @@
+{
+ "slug": "2026-04-02-artemis2-launch",
+ "date": "2026-04-02",
+ "title": "アルテミス2号、4人を乗せて月へ",
+ "category": "other",
+ "summary": "米東部時間4月1日午後6時35分（日本時間2日7時35分）、4人の宇宙飛行士を乗せたオリオン宇宙船がSLSで打ち上げられた。1972年以来となる有人の月飛行で、着陸はせず月を回って地球へ戻る約10日間の計画。",
+ "sources": [
+  "https://www.nasa.gov/blogs/missions/2026/04/01/live-artemis-ii-launch-day-updates/",
+  "https://www.npr.org/2026/04/01/nx-s1-5768254/nasa-artemis-ii-astronauts-moon-launch"
+ ],
+ "clips": [
+  {
+   "videoId": "Tf_UjBMIzNo",
+   "channel": "NASA",
+   "videoTitle": "NASA's Artemis II Crew Launches To The Moon (Official Broadcast)",
+   "t": 20215,
+   "url": "https://www.youtube.com/watch?v=Tf_UjBMIzNo&t=20215s",
+   "what": "発射台でSLSが点火し、白煙を広げて青空へ上昇していく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 19319404,
+   "camera": "ケネディ宇宙センター 39B射点（米国フロリダ州）",
+   "lat": 28.63,
+   "lng": -80.62
+  }
+ ],
+ "share": "半世紀ぶりに人が月へ向かう。4人を乗せたアルテミス2号の打ち上げ。"
+}

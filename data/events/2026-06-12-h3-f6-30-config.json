@@ -1,0 +1,28 @@
+{
+ "slug": "2026-06-12-h3-f6-30-config",
+ "date": "2026-06-12",
+ "title": "H3ロケット6号機、ブースタなしの30形態で初飛行",
+ "category": "other",
+ "summary": "9時53分59秒、固体ロケットブースタを使わない「30形態」のH3ロケット6号機が打ち上げられた。液体エンジンだけの大型ロケットは国内初で、2025年12月の8号機の失敗から約半年ぶりの打ち上げ再開だった。",
+ "sources": [
+  "https://global.jaxa.jp/press/2026/06/20260612-1_e.html",
+  "https://scienceportal.jst.go.jp/stories/20260612_s01/"
+ ],
+ "clips": [
+  {
+   "videoId": "1U9WBmfUMZs",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "H3ロケット6号機(30形態試験機)打上げライブ中継（日本語）",
+   "t": 3350,
+   "url": "https://www.youtube.com/watch?v=1U9WBmfUMZs&t=3350s",
+   "what": "点火の瞬間。射点が白煙に包まれ、ブースタのない細身の機体が曇り空へ上っていく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 504113,
+   "camera": "種子島宇宙センター 吉信射点（鹿児島県南種子町）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "ブースタなし、液体エンジンだけで上がる初めての大型ロケット。H3の30形態。"
+}

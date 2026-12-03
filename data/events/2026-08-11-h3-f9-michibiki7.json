@@ -1,0 +1,28 @@
+{
+ "slug": "2026-08-11-h3-f9-michibiki7",
+ "date": "2026-08-11",
+ "title": "H3ロケット9号機、未明にみちびき7号機を打ち上げ",
+ "category": "other",
+ "summary": "4時23分31秒、台風で延期していたH3ロケット9号機が打ち上げられ、約29分後にみちびき7号機を静止遷移軌道に投入した。前年12月の8号機の失敗のあと、6月に続く成功だった。",
+ "sources": [
+  "https://scienceportal.jst.go.jp/newsflash/20260812_n01/",
+  "https://kumanichi.com/articles/2024117"
+ ],
+ "clips": [
+  {
+   "videoId": "fH9hQn8ebp4",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "準天頂衛星システム「みちびき7号機」/H3ロケット9号機打上げライブ中継",
+   "t": 3495,
+   "url": "https://www.youtube.com/watch?v=fH9hQn8ebp4&t=3495s",
+   "what": "夜の射点で点火、画面が真っ白に光り、炎の柱が闇の空へ上っていく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 262279,
+   "camera": "種子島宇宙センター 吉信射点（鹿児島県南種子町）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "未明の種子島が真昼のように光った。みちびき7号機を載せたH3、9号機。"
+}

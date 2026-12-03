@@ -1,5 +1,5 @@
 {
- "count": 67,
+ "count": 85,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -34,6 +34,14 @@
    "clips": 1
   },
   {
+   "slug": "2026-10-20-h3-f10-mmx",
+   "date": "2026-10-20",
+   "title": "H3ロケット10号機、火星衛星探査機MMXを打ち上げ",
+   "category": "other",
+   "share": "火星の衛星へ向かう旅の始まり。夜明け前の種子島からMMXを載せたH3が上がる。",
+   "clips": 1
+  },
+  {
    "slug": "2026-08-29-omagari-fireworks",
    "date": "2026-08-29",
    "title": "第98回大曲の花火、大会提供花火",
@@ -42,11 +50,27 @@
    "clips": 1
   },
   {
+   "slug": "2026-08-13-europe-total-solar-eclipse",
+   "date": "2026-08-13",
+   "title": "スペイン本土で1905年以来の皆既日食",
+   "category": "eclipse",
+   "share": "ヨーロッパに27年ぶりの皆既日食。スペインの空に広がったコロナ。",
+   "clips": 1
+  },
+  {
    "slug": "2026-08-13-kachimai-fireworks",
    "date": "2026-08-13",
    "title": "第74回勝毎花火大会",
    "category": "fireworks",
    "share": "レーザーと花火が重なる、2026年の勝毎花火。十勝毎日新聞の公式配信から。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-08-11-h3-f9-michibiki7",
+   "date": "2026-08-11",
+   "title": "H3ロケット9号機、未明にみちびき7号機を打ち上げ",
+   "category": "other",
+   "share": "未明の種子島が真昼のように光った。みちびき7号機を載せたH3、9号機。",
    "clips": 1
   },
   {
@@ -87,6 +111,22 @@
    "title": "岩手県沖の地震 三沢の情報カメラが大きく揺れる",
    "category": "other",
    "share": "2026年6月25日朝、岩手県沖の地震で階上町は震度6強。三沢の定点カメラは画面が流れるほど揺れた。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-06-12-h3-f6-30-config",
+   "date": "2026-06-12",
+   "title": "H3ロケット6号機、ブースタなしの30形態で初飛行",
+   "category": "other",
+   "share": "ブースタなし、液体エンジンだけで上がる初めての大型ロケット。H3の30形態。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-04-02-artemis2-launch",
+   "date": "2026-04-02",
+   "title": "アルテミス2号、4人を乗せて月へ",
+   "category": "other",
+   "share": "半世紀ぶりに人が月へ向かう。4人を乗せたアルテミス2号の打ち上げ。",
    "clips": 1
   },
   {
@@ -202,6 +242,22 @@
    "clips": 1
   },
   {
+   "slug": "2025-10-26-h3-f7-htvx1",
+   "date": "2025-10-26",
+   "title": "H3ロケット7号機、新型補給機HTV-X1を打ち上げ",
+   "category": "other",
+   "share": "ブースタ4本のH3が初飛行。新型補給機HTV-Xを載せ、青空を上る。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-10-24-comet-lemmon",
+   "date": "2025-10-24",
+   "title": "レモン彗星、夕空に尾をひく",
+   "category": "comet",
+   "share": "次に戻るのは約1000年後。夕空に尾をのばしたレモン彗星を広島から。",
+   "clips": 1
+  },
+  {
    "slug": "2025-10-23-fuji-first-snow",
    "date": "2025-10-23",
    "title": "富士山が初冠雪、夕方は幕張でダイヤモンド富士",
@@ -274,6 +330,14 @@
    "clips": 1
   },
   {
+   "slug": "2025-02-02-h3-f5-michibiki6",
+   "date": "2025-02-02",
+   "title": "H3ロケット5号機、みちびき6号機を打ち上げ",
+   "category": "other",
+   "share": "夕方の種子島からみちびき6号機へ。H3、4回連続の成功。",
+   "clips": 1
+  },
+  {
    "slug": "2025-01-01-aurora-rikubetsu",
    "date": "2025-01-01",
    "title": "元日の夜、陸別に赤いオーロラ",
@@ -322,11 +386,27 @@
    "clips": 1
   },
   {
+   "slug": "2024-11-04-h3-f4-kirameki3",
+   "date": "2024-11-04",
+   "title": "H3ロケット4号機、きらめき3号を打ち上げ",
+   "category": "other",
+   "share": "H3初の静止トランスファ軌道へ。曇り空の種子島から4号機が上がる。",
+   "clips": 1
+  },
+  {
    "slug": "2024-10-16-comet-tsuchinshan-atlas",
    "date": "2024-10-16",
    "title": "紫金山・アトラス彗星が夕空に長い尾",
    "category": "comet",
    "share": "夕方の空にほうき星。2024年10月の紫金山・アトラス彗星を名寄の天文台から。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-10-13-starship-flight5-booster-catch",
+   "date": "2024-10-13",
+   "title": "スターシップ5回目の試験、ブースターを塔の「箸」でつかむ",
+   "category": "other",
+   "share": "戻ってきたロケットを塔がつかむ。スターシップ5回目の試験、初めてのブースター回収。",
    "clips": 1
   },
   {
@@ -394,6 +474,14 @@
    "clips": 1
   },
   {
+   "slug": "2024-07-01-h3-f3-alos4",
+   "date": "2024-07-01",
+   "title": "H3ロケット3号機、だいち4号を打ち上げ",
+   "category": "other",
+   "share": "H3が初めて実用衛星を軌道へ。2024年7月1日、だいち4号を載せた3号機の打ち上げ。",
+   "clips": 1
+  },
+  {
    "slug": "2024-05-11-aurora-hokkaido",
    "date": "2024-05-11",
    "title": "北海道で低緯度オーロラ",
@@ -416,6 +504,14 @@
    "category": "sakura",
    "share": "地震で傾いたままのカメラに、満開の桜と走る列車。2024年春の能登さくら駅。",
    "clips": 1
+  },
+  {
+   "slug": "2024-04-09-north-america-total-solar-eclipse",
+   "date": "2024-04-09",
+   "title": "北米を横断した皆既日食",
+   "category": "eclipse",
+   "share": "北米を月の影が横断した日。ダラスで太陽が黒く抜け、コロナが広がる瞬間をNASA中継で。",
+   "clips": 2
   },
   {
    "slug": "2024-02-17-h3-tf2-launch",
@@ -482,6 +578,14 @@
    "clips": 1
   },
   {
+   "slug": "2023-10-15-us-annular-solar-eclipse",
+   "date": "2023-10-15",
+   "title": "米国を横断した金環日食",
+   "category": "eclipse",
+   "share": "太陽が「火の輪」に。アルバカーキからNASAが中継した2023年10月の金環日食。",
+   "clips": 1
+  },
+  {
    "slug": "2023-10-05-fuji-first-snow",
    "date": "2023-10-05",
    "title": "富士山が初冠雪（2023年）",
@@ -530,11 +634,51 @@
    "clips": 1
   },
   {
+   "slug": "2022-11-16-artemis1-launch",
+   "date": "2022-11-16",
+   "title": "アルテミス1号、SLSの初打ち上げ",
+   "category": "other",
+   "share": "夜のフロリダが真昼のように光った。月へ向かう新型ロケットSLSの初打ち上げ。",
+   "clips": 1
+  },
+  {
+   "slug": "2022-11-08-total-lunar-eclipse-uranus",
+   "date": "2022-11-08",
+   "title": "皆既月食と天王星食が同じ夜に",
+   "category": "eclipse",
+   "share": "442年ぶりに皆既月食と天王星食が重なった夜。赤銅色に沈む月を北海道から4Kで。",
+   "clips": 1
+  },
+  {
    "slug": "2022-03-16-fukushima-oki-earthquake",
    "date": "2022-03-16",
    "title": "福島県沖の地震 その夜の東京タワー",
    "category": "other",
    "share": "2022年3月16日23時36分、福島県沖でM7.4。その夜も東京タワーは灯り、定点カメラが映し続けていた。",
+   "clips": 1
+  },
+  {
+   "slug": "2021-11-19-partial-lunar-eclipse",
+   "date": "2021-11-19",
+   "title": "ほぼ皆既の部分月食",
+   "category": "eclipse",
+   "share": "月の97.8%が影に入った「ほぼ皆既」。赤い月の端だけが細く光る、2021年11月の部分月食。",
+   "clips": 1
+  },
+  {
+   "slug": "2021-11-09-epsilon-f5",
+   "date": "2021-11-09",
+   "title": "イプシロンロケット5号機、小型衛星9基を投入",
+   "category": "other",
+   "share": "山あいの発射台から小型衛星9基を宇宙へ。内之浦から上がるイプシロン5号機。",
+   "clips": 1
+  },
+  {
+   "slug": "2021-05-26-super-moon-total-lunar-eclipse",
+   "date": "2021-05-26",
+   "title": "スーパームーンの皆既月食",
+   "category": "eclipse",
+   "share": "2021年いちばん大きな満月が、地球の影で赤く染まった。釧路の望遠鏡がとらえた皆既月食。",
    "clips": 1
   }
  ]

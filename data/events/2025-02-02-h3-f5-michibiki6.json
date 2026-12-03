@@ -1,0 +1,28 @@
+{
+ "slug": "2025-02-02-h3-f5-michibiki6",
+ "date": "2025-02-02",
+ "title": "H3ロケット5号機、みちびき6号機を打ち上げ",
+ "category": "other",
+ "summary": "17時30分、H3ロケット5号機が準天頂衛星「みちびき6号機」を載せて打ち上げられ、約29分後に静止トランスファ軌道へ投入した。H3は2号機から4回連続の成功となった。",
+ "sources": [
+  "https://space-connect.jp/qzs-6/",
+  "https://news.mynavi.jp/techplus/article/20250205-3122402"
+ ],
+ "clips": [
+  {
+   "videoId": "uZkj9FkYMyQ",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "「みちびき6号機」（準天頂衛星）／H3ロケット5号機打上げライブ中継",
+   "t": 2985,
+   "url": "https://www.youtube.com/watch?v=uZkj9FkYMyQ&t=2985s",
+   "what": "点火から離昇。夕方の雲を背に白い噴煙の柱が伸び、機体が傾きながら上昇していく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 675376,
+   "camera": "種子島宇宙センター 吉信射点（鹿児島県南種子町）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "夕方の種子島からみちびき6号機へ。H3、4回連続の成功。"
+}

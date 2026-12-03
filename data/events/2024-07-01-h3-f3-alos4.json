@@ -1,0 +1,27 @@
+{
+ "slug": "2024-07-01-h3-f3-alos4",
+ "date": "2024-07-01",
+ "title": "H3ロケット3号機、だいち4号を打ち上げ",
+ "category": "other",
+ "summary": "12時6分42秒、H3ロケット3号機が種子島から打ち上げられ、先進レーダ衛星「だいち4号」を軌道に投入した。主衛星を載せたH3としては初めての成功だった。",
+ "sources": [
+  "https://scienceportal.jst.go.jp/newsflash/20240702_n02/"
+ ],
+ "clips": [
+  {
+   "videoId": "jNIkhZxE9vM",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "先進レーダ衛星「だいち4号」（ALOS-4）／H3ロケット3号機打上げライブ中継",
+   "t": 4590,
+   "url": "https://www.youtube.com/watch?v=jNIkhZxE9vM&t=4590s",
+   "what": "射点のカウントダウンが残り数秒。この直後に白煙を噴いて上昇し、青空へ",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 523029,
+   "camera": "種子島宇宙センター 吉信射点（鹿児島県南種子町）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "H3が初めて実用衛星を軌道へ。2024年7月1日、だいち4号を載せた3号機の打ち上げ。"
+}

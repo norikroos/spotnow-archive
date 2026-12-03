@@ -1,0 +1,27 @@
+{
+ "slug": "2024-11-04-h3-f4-kirameki3",
+ "date": "2024-11-04",
+ "title": "H3ロケット4号機、きらめき3号を打ち上げ",
+ "category": "other",
+ "summary": "15時48分、H3ロケット4号機が防衛通信衛星「きらめき3号」を載せて打ち上げられ、約29分後に衛星を分離した。H3として初めての静止トランスファ軌道への投入だった。",
+ "sources": [
+  "https://scienceportal.jst.go.jp/newsflash/20241105_n02/"
+ ],
+ "clips": [
+  {
+   "videoId": "O4-8AoaSzbQ",
+   "channel": "JAXA | 宇宙航空研究開発機構",
+   "videoTitle": "Xバンド防衛通信衛星「きらめき3号」／H3ロケット4号機打上げライブ中継",
+   "t": 2870,
+   "url": "https://www.youtube.com/watch?v=O4-8AoaSzbQ&t=2870s",
+   "what": "射点の機体が点火し、まばゆい炎と白煙に包まれて離昇",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 403201,
+   "camera": "種子島宇宙センター 吉信射点（鹿児島県南種子町）",
+   "lat": 30.4,
+   "lng": 130.97
+  }
+ ],
+ "share": "H3初の静止トランスファ軌道へ。曇り空の種子島から4号機が上がる。"
+}

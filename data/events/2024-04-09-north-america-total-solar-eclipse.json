@@ -1,0 +1,42 @@
+{
+ "slug": "2024-04-09-north-america-total-solar-eclipse",
+ "date": "2024-04-09",
+ "title": "北米を横断した皆既日食",
+ "category": "eclipse",
+ "summary": "4月8日（日本時間9日未明）、月の本影がメキシコから米国テキサス、メーン州を経てカナダへ横断した。ダラスの皆既は現地13時40分から44分まで。NASAが各地の中継を結んで配信した。",
+ "sources": [
+  "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/where-when/",
+  "https://svs.gsfc.nasa.gov/5219"
+ ],
+ "clips": [
+  {
+   "videoId": "2MJY_ptQW1o",
+   "channel": "NASA",
+   "videoTitle": "2024 Total Solar Eclipse: Through the Eyes of NASA (Official Broadcast)",
+   "t": 6650,
+   "url": "https://www.youtube.com/watch?v=2MJY_ptQW1o&t=6650s",
+   "what": "ダラスの皆既の瞬間。ダイヤモンドリングのあと、黒い太陽のまわりに白いコロナが広がる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 11928686,
+   "camera": "NASA中継のダラス会場のカメラ（米国テキサス州）",
+   "lat": 32.78,
+   "lng": -96.8
+  },
+  {
+   "videoId": "2MJY_ptQW1o",
+   "channel": "NASA",
+   "videoTitle": "2024 Total Solar Eclipse: Through the Eyes of NASA (Official Broadcast)",
+   "t": 7300,
+   "url": "https://www.youtube.com/watch?v=2MJY_ptQW1o&t=7300s",
+   "what": "アーカンソー州ラッセルビルの皆既。画面いっぱいのコロナ",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 11928686,
+   "camera": "NASA中継のラッセルビル会場の望遠鏡（米国アーカンソー州）",
+   "lat": 35.28,
+   "lng": -93.13
+  }
+ ],
+ "share": "北米を月の影が横断した日。ダラスで太陽が黒く抜け、コロナが広がる瞬間をNASA中継で。"
+}

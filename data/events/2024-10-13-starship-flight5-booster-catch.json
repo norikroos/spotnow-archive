@@ -1,0 +1,28 @@
+{
+ "slug": "2024-10-13-starship-flight5-booster-catch",
+ "date": "2024-10-13",
+ "title": "スターシップ5回目の試験、ブースターを塔の「箸」でつかむ",
+ "category": "other",
+ "summary": "SpaceXの大型ロケット「スターシップ」の5回目の飛行試験で、発射台に戻ってきた1段目ブースターを、発射塔の2本のアームが空中でつかまえた。初めての試みで、上段の宇宙船は計画どおりインド洋に着水した。",
+ "sources": [
+  "https://www.space.com/spacex-starship-flight-5-launch-super-heavy-booster-catch-success-video",
+  "https://www.scientificamerican.com/article/spacex-catches-a-falling-starship-a-first-in-spaceflight-history/"
+ ],
+ "clips": [
+  {
+   "videoId": "YC87WmFN_As",
+   "channel": "NASASpaceflight",
+   "videoTitle": "🔴FULL REPLAY: SpaceX Launches Starship Flight 5 (and Catches A Booster)",
+   "t": 12720,
+   "url": "https://www.youtube.com/watch?v=YC87WmFN_As&t=12720s",
+   "what": "エンジンを噴きながら降りてきたブースターが塔の横で止まり、アームに挟まれて宙に浮いたまま静止する",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 2213161,
+   "camera": "NASASpaceflightのスターベース定点カメラ（米国テキサス州）",
+   "lat": 26.0,
+   "lng": -97.16
+  }
+ ],
+ "share": "戻ってきたロケットを塔がつかむ。スターシップ5回目の試験、初めてのブースター回収。"
+}

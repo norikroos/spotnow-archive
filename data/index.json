@@ -1,5 +1,5 @@
 {
- "count": 98,
+ "count": 109,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -31,6 +31,14 @@
    "title": "富士山が初冠雪（新しい観測方法で初）",
    "category": "fuji",
    "share": "目視をやめた最初の初冠雪。2026年10月30日、雲の下に白い山肌がのぞいた朝。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-10-28-adventure-world-rockhopper-hatch",
+   "date": "2026-10-28",
+   "title": "白浜でキタイワトビペンギンがふ化",
+   "category": "other",
+   "share": "殻がぱかっと割れて、黒いヒナが転がり出る。白浜のキタイワトビペンギン誕生。",
    "clips": 1
   },
   {
@@ -106,6 +114,14 @@
    "clips": 1
   },
   {
+   "slug": "2026-06-30-cornell-hawks-p3-fledge",
+   "date": "2026-06-30",
+   "title": "コーネル大のノスリ、末っ子が巣立ち",
+   "category": "other",
+   "share": "夕焼けの手すりで迷ったあと、最後のヒナもキャンパスの空へ。",
+   "clips": 1
+  },
+  {
    "slug": "2026-06-25-iwate-oki-earthquake",
    "date": "2026-06-25",
    "title": "岩手県沖の地震 三沢の情報カメラが大きく揺れる",
@@ -122,11 +138,35 @@
    "clips": 1
   },
   {
+   "slug": "2026-06-11-hellgate-osprey-hatch",
+   "date": "2026-06-11",
+   "title": "ミサゴのIris、新しい相手とヒナ誕生",
+   "category": "other",
+   "share": "まだらの卵の横に、生まれたてのミサゴ。モンタナのIrisに2026年のヒナ。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-06-08-kestrel-cam-first-fledge",
+   "date": "2026-06-08",
+   "title": "チョウゲンボウの巣箱から最初の1羽",
+   "category": "other",
+   "share": "巣穴から顔をのぞかせて、一瞬で草原へ。チョウゲンボウの最初の巣立ち。",
+   "clips": 1
+  },
+  {
    "slug": "2026-04-27-double-rainbow-tokyo",
    "date": "2026-04-27",
    "title": "東京の空に二重の虹",
    "category": "other",
    "share": "雨上がり、スカイツリーの隣に二重の虹。2026年4月27日の東京。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-04-05-big-bear-eaglet-hatch",
+   "date": "2026-04-05",
+   "title": "ビッグベアのハクトウワシにヒナ",
+   "category": "other",
+   "share": "夜の巣で、割れた殻の横にハクトウワシの新しいヒナ。",
    "clips": 1
   },
   {
@@ -215,6 +255,14 @@
    "title": "シドニー湾の年越し花火（2026年へ）",
    "category": "crowd",
    "share": "日本時間の夜10時、ひと足早く新年を迎えるシドニー湾。ハーバーブリッジが花火に包まれる瞬間。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-12-18-falconcam-girri-fledge",
+   "date": "2025-12-18",
+   "title": "豪州の大学の塔からハヤブサが巣立ち",
+   "category": "other",
+   "share": "塔の縁で何度も翼を広げて、ハヤブサのヒナが初めての空へ。",
    "clips": 1
   },
   {
@@ -346,6 +394,22 @@
    "clips": 1
   },
   {
+   "slug": "2025-06-08-big-bear-gizmo-fledge",
+   "date": "2025-06-08",
+   "title": "ビッグベアのワシ、ギズモが巣立ち",
+   "category": "other",
+   "share": "湖を見下ろす松の巣から、ハクトウワシのギズモが初めての空へ。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-05-03-cornell-hawks-o1-hatch",
+   "date": "2025-05-03",
+   "title": "コーネル大のアカオノスリに第1子",
+   "category": "other",
+   "share": "親鳥が腰を上げると、卵の間に濡れたヒナ。コーネル大のアカオノスリ、2025年の第1子。",
+   "clips": 1
+  },
+  {
    "slug": "2025-03-17-pearl-beni-fuji-yamanakako",
    "date": "2025-03-17",
    "title": "朝の紅富士と山頂に沈む月が重なる",
@@ -375,6 +439,14 @@
    "title": "H3ロケット5号機、みちびき6号機を打ち上げ",
    "category": "other",
    "share": "夕方の種子島からみちびき6号機へ。H3、4回連続の成功。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-01-30-royal-cam-albatross-chick",
+   "date": "2025-01-30",
+   "title": "シロアホウドリのヒナ、父鳥の下へ",
+   "category": "other",
+   "share": "保育器でかえったアホウドリのヒナを、レンジャーが父鳥のお腹の下へ。",
    "clips": 1
   },
   {
@@ -522,6 +594,14 @@
    "clips": 1
   },
   {
+   "slug": "2024-06-17-shiretoko-bear-first-of-season",
+   "date": "2024-06-17",
+   "title": "知床の森のカメラに今季初のヒグマ",
+   "category": "other",
+   "share": "人の入れない知床の森を、今季初のヒグマがまっすぐ横切った。",
+   "clips": 1
+  },
+  {
    "slug": "2024-05-11-aurora-hokkaido",
    "date": "2024-05-11",
    "title": "北海道で低緯度オーロラ",
@@ -655,6 +735,14 @@
    "title": "4年ぶりの熊野大花火、海上自爆",
    "category": "fireworks",
    "share": "延期を乗り越えて4年ぶりに開かれた熊野大花火。海面で扇のように開く「海上自爆」を。",
+   "clips": 1
+  },
+  {
+   "slug": "2023-08-27-kushimoto-loggerhead-hatch",
+   "date": "2023-08-27",
+   "title": "串本の人工砂浜から子ガメが一斉に",
+   "category": "other",
+   "share": "夜の砂がふくらみ、黒い子ガメがいっせいに這い出す。串本の人工砂浜を真上から。",
    "clips": 1
   },
   {

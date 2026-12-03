@@ -1,0 +1,27 @@
+{
+ "slug": "2023-08-27-kushimoto-loggerhead-hatch",
+ "date": "2023-08-27",
+ "title": "串本の人工砂浜から子ガメが一斉に",
+ "category": "other",
+ "summary": "和歌山の串本海中公園は2023年、ウミガメの人工産卵場で子ガメが砂から出てくる様子を初めてライブ配信した。8月27日の夜、7月2日に産まれた巣の砂がくずれ、アカウミガメの子が次々に這い出した。配信者によると、この巣から49匹が生まれた。",
+ "sources": [
+  "https://www.kushimoto.co.jp/marinepavilion/data/52-6.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "KsGBhWosTHk",
+   "channel": "串本海中公園飼育",
+   "videoTitle": "2023/8/27 串本海中公園ウミガメ孵化脱出ライブ配信（脱出有り）",
+   "t": 3430,
+   "url": "https://www.youtube.com/watch?v=KsGBhWosTHk&t=3430s",
+   "what": "暗視カメラで真上から映した砂地。0:57:20ごろ中央の砂が動き出し、0:57:50に黒い子ガメが現れ、0:58:20には十数匹が四方へ散っていく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 313,
+   "camera": "串本海中公園 ウミガメ人工産卵場の監視カメラ（和歌山県串本町）",
+   "lat": 33.47,
+   "lng": 135.79
+  }
+ ],
+ "share": "夜の砂がふくらみ、黒い子ガメがいっせいに這い出す。串本の人工砂浜を真上から。"
+}

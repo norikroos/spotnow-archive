@@ -1,0 +1,28 @@
+{
+ "slug": "2024-07-27-sumidagawa-fireworks",
+ "date": "2024-07-27",
+ "title": "第47回隅田川花火大会",
+ "category": "fireworks",
+ "summary": "東京の夏を代表する隅田川花火大会が2024年7月27日に開かれ、2つの会場から約2万発が打ち上げられた。テレビ東京は公式YouTubeで川沿いの定点カメラ映像を生配信した。",
+ "sources": [
+  "https://www.city.sumida.lg.jp/wadai/r6/060727.files/060727.pdf",
+  "https://travel.watch.impress.co.jp/docs/news/1611680.html"
+ ],
+ "clips": [
+  {
+   "videoId": "l-25tHjLSRk",
+   "channel": "テレ東公式 TV TOKYO",
+   "videoTitle": "【隅田川花火大会2024】独占定点中継①",
+   "t": 4890,
+   "url": "https://www.youtube.com/watch?v=l-25tHjLSRk&t=4890s",
+   "what": "川面に街の灯りが映る夜空に、白い大輪が続けて開く",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 368087,
+   "camera": "テレビ東京の隅田川沿い定点カメラ（東京都台東区・墨田区）",
+   "lat": 35.713,
+   "lng": 139.803
+  }
+ ],
+ "share": "2024年の隅田川花火、テレ東の定点カメラから。川面に映る大輪をもう一度。"
+}

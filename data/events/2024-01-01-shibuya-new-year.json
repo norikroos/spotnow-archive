@@ -1,0 +1,28 @@
+{
+ "slug": "2024-01-01-shibuya-new-year",
+ "date": "2024-01-01",
+ "title": "カウントダウン中止の渋谷で迎えた2024年",
+ "category": "crowd",
+ "summary": "2023年の大みそか、渋谷駅前のカウントダウンイベントは中止となり、駅周辺では路上飲酒も禁止された。それでもスクランブル交差点には多くの人が集まり、TBSの定点カメラは静かに年明けを映した。配信は0時直後に横浜港のニューイヤー花火へ切り替わった。",
+ "sources": [
+  "https://www.timeout.jp/tokyo/ja/news/2024-new-years-countdown-at-shibuya-crossing-is-cancelled-121223",
+  "https://www.watch.impress.co.jp/docs/news/1558139.html"
+ ],
+ "clips": [
+  {
+   "videoId": "ZfKefCgJpYc",
+   "channel": "TBS NEWS DIG Powered by JNN",
+   "videoTitle": "【年越しLIVE】渋谷の様子＆横浜の花火！大みそか　Shibuya Crossing Live cam　渋谷カウントダウンは中止（12月31日）| TBS NEWS DIG",
+   "t": 21560,
+   "url": "https://www.youtube.com/watch?v=ZfKefCgJpYc&t=21560s",
+   "what": "23:59台、交差点を見下ろす定点カメラに年明けを待つ人だかり。0時を過ぎると横浜港の緑の花火に切り替わる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 198369,
+   "camera": "TBSの渋谷スクランブル交差点定点カメラ（東京都渋谷区）",
+   "lat": 35.6595,
+   "lng": 139.7005
+  }
+ ],
+ "share": "カウントダウン中止の渋谷。それでも交差点には人が集まり、定点カメラが静かな年明けを見届けた。"
+}

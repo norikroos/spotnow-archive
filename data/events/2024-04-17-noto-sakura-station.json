@@ -1,0 +1,28 @@
+{
+ "slug": "2024-04-17-noto-sakura-station",
+ "date": "2024-04-17",
+ "title": "能登さくら駅、震災の年の満開",
+ "category": "sakura",
+ "summary": "のと鉄道・能登鹿島駅は、ホームを覆う桜のトンネルから「能登さくら駅」と呼ばれる。2024年は能登半島地震で被災した鉄道の復旧直後に満開を迎え、地震で柱が傾いたままのライブカメラが、桜の下を走る列車を映し続けた。",
+ "sources": [
+  "https://sp.m.jiji.com/english/show/32393",
+  "https://kumanichi.com/articles/1978423"
+ ],
+ "clips": [
+  {
+   "videoId": "efpa7mOvaP4",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【LIVE】🌸能登さくら駅🌸 満開夜桜ライブカメラ ＜石川県穴水町 のと鉄道／能登鹿島駅周辺＞2024年4月17日(水)",
+   "t": 740,
+   "url": "https://www.youtube.com/watch?v=efpa7mOvaP4&t=740s",
+   "what": "夕方、満開の桜に両側から覆われた線路を、のと鉄道の列車が走ってくる（地震の影響で画面は傾いている）",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 7765,
+   "camera": "穴水町のライブカメラ（石川県穴水町・能登鹿島駅）",
+   "lat": 37.217,
+   "lng": 136.873
+  }
+ ],
+ "share": "地震で傾いたままのカメラに、満開の桜と走る列車。2024年春の能登さくら駅。"
+}

@@ -1,6 +1,54 @@
 {
- "count": 1,
+ "count": 10,
  "events": [
+  {
+   "slug": "2026-11-30-happoen-red-garden",
+   "date": "2026-11-30",
+   "title": "八芳園の庭園が赤一色に",
+   "category": "other",
+   "share": "都心の日本庭園が真っ赤に。白金台・八芳園の紅葉ライトアップを生中継で。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-11-28-ueno-ginkgo",
+   "date": "2025-11-28",
+   "title": "上野公園のイチョウが黄金色に",
+   "category": "other",
+   "share": "西郷さんの隣で、イチョウが黄金色に。2025年秋の上野公園。",
+   "clips": 1
+  },
+  {
+   "slug": "2025-01-01-tocho-countdown",
+   "date": "2025-01-01",
+   "title": "都庁の壁面に映したカウントダウン",
+   "category": "crowd",
+   "share": "都庁の壁がまるごとカウントダウンの時計に。2025年の幕開けを新宿で。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-08-31-omagari-fireworks",
+   "date": "2024-08-31",
+   "title": "大曲の花火 第96回全国花火競技大会",
+   "category": "fireworks",
+   "share": "花火師が日本一を競う大曲の夜。河川敷いっぱいに広がったワイドスターマイン。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-08-03-nagaoka-phoenix",
+   "date": "2024-08-03",
+   "title": "長岡花火のフェニックス、能登へのエールも込めて",
+   "category": "fireworks",
+   "share": "中越から20年、能登へ。長岡の夜空に横一線で広がったフェニックス2024。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-07-27-sumidagawa-fireworks",
+   "date": "2024-07-27",
+   "title": "第47回隅田川花火大会",
+   "category": "fireworks",
+   "share": "2024年の隅田川花火、テレ東の定点カメラから。川面に映る大輪をもう一度。",
+   "clips": 1
+  },
   {
    "slug": "2024-05-11-aurora-hokkaido",
    "date": "2024-05-11",
@@ -8,6 +56,30 @@
    "category": "aurora",
    "share": "2024年5月11日、北海道名寄市のライブカメラに映った赤いオーロラ",
    "clips": 2
+  },
+  {
+   "slug": "2024-04-20-hirosaki-sakura",
+   "date": "2024-04-20",
+   "title": "弘前公園の桜が見頃に",
+   "category": "sakura",
+   "share": "弘前城の天守がピンクに埋もれる季節。2024年の弘前公園、満開の昼。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-04-17-noto-sakura-station",
+   "date": "2024-04-17",
+   "title": "能登さくら駅、震災の年の満開",
+   "category": "sakura",
+   "share": "地震で傾いたままのカメラに、満開の桜と走る列車。2024年春の能登さくら駅。",
+   "clips": 1
+  },
+  {
+   "slug": "2024-01-01-shibuya-new-year",
+   "date": "2024-01-01",
+   "title": "カウントダウン中止の渋谷で迎えた2024年",
+   "category": "crowd",
+   "share": "カウントダウン中止の渋谷。それでも交差点には人が集まり、定点カメラが静かな年明けを見届けた。",
+   "clips": 1
   }
  ]
 }

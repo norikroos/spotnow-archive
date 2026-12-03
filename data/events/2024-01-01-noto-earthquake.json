@@ -1,0 +1,28 @@
+{
+ "slug": "2024-01-01-noto-earthquake",
+ "date": "2024-01-01",
+ "title": "能登半島地震 福井市の情報カメラが揺れる",
+ "category": "other",
+ "summary": "気象庁によると、2024年1月1日16時10分、石川県能登地方の深さ16kmでマグニチュード7.6の地震が発生し、最大震度7を観測した。一連の活動は「令和6年能登半島地震」と名付けられた。震源から離れた福井市でも震度5弱となり、福井テレビのカメラが揺れる市街地を記録した。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2401/01b/202401011810_2.html",
+  "https://www.jma.go.jp/jma/press/2401/01a/kaisetsu202401011810.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "9SozFegCP5c",
+   "channel": "福井テレビチャンネル",
+   "videoTitle": "【令和6年能登半島地震】福井県内のライブカメラ映像",
+   "t": 37,
+   "url": "https://www.youtube.com/watch?v=9SozFegCP5c&t=37s",
+   "what": "JR福井駅周辺のビル群を見下ろすカメラ。画面の時刻16時11分23秒から29秒ごろ、高層ビルの位置が左右にずれて画面が揺れる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 31312,
+   "camera": "福井テレビのライブカメラ（福井県福井市・JR福井駅周辺）",
+   "lat": 36.06,
+   "lng": 136.22
+  }
+ ],
+ "share": "2024年元日16時10分、能登半島地震。150km以上離れた福井市でも、定点カメラの街並みが揺れた。"
+}

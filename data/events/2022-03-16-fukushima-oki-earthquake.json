@@ -1,0 +1,28 @@
+{
+ "slug": "2022-03-16-fukushima-oki-earthquake",
+ "date": "2022-03-16",
+ "title": "福島県沖の地震 その夜の東京タワー",
+ "category": "other",
+ "summary": "気象庁によると、2022年3月16日23時36分ごろ福島県沖の深さ57kmでマグニチュード7.4の地震が発生し、宮城県と福島県で最大震度6強を観測した。宮城県と福島県に津波注意報が出された。東京でもこの時刻、浜松町から東京タワーを映す配信が続いていた。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2203/17a/202203170130.html",
+  "https://www.data.jma.go.jp/eqev/data/gaikyo/monthly/202203/202203tokushuu_1_1.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "TTimgH8LsSE",
+   "channel": "LIVE-TOKYO-SKY",
+   "videoTitle": "2022.03.16-17  福島県沖地震の東京タワー+虎ノ門・麻布台プロジェクトのライブカメラ",
+   "t": 7345,
+   "url": "https://www.youtube.com/watch?v=TTimgH8LsSE&t=7345s",
+   "what": "ライトアップされた東京タワーと周りの夜景。配信開始時刻（21時33分35秒）から計算した23時36分の位置。プレビューでは画面の揺れは確かめられない",
+   "verified": "calculated",
+   "wasLive": true,
+   "views": 11129,
+   "camera": "浜松町から東京タワーを映すライブカメラ（東京都港区）",
+   "lat": 35.656,
+   "lng": 139.757
+  }
+ ],
+ "share": "2022年3月16日23時36分、福島県沖でM7.4。その夜も東京タワーは灯り、定点カメラが映し続けていた。"
+}

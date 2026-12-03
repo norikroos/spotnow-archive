@@ -1,0 +1,28 @@
+{
+ "slug": "2026-06-25-iwate-oki-earthquake",
+ "date": "2026-06-25",
+ "title": "岩手県沖の地震 三沢の情報カメラが大きく揺れる",
+ "category": "other",
+ "summary": "気象庁によると、2026年6月25日7時30分ごろ岩手県沖で地震が発生し、青森県階上町で最大震度6強を観測した。規模は速報値でマグニチュード6.9、のちの解析でM7.2（深さ44km）とされた。青森・岩手の沿岸に置かれた情報カメラが朝の揺れを記録した。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2606/25a/202606250930.html",
+  "https://www.jma.go.jp/jma/press/2607/08c/2606tohoku.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "V_QGz7i38_g",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【揺れの瞬間まとめ】青森で震度6強　八戸、盛岡など各地の揺れは(2026年6月25日)",
+   "t": 23,
+   "url": "https://www.youtube.com/watch?v=V_QGz7i38_g&t=23s",
+   "what": "林と畑の向こうに市街地が広がる三沢市の情報カメラ。0:25ごろから画面全体が横に流れるほど激しくぶれ、0:30過ぎに収まっていく",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 31452,
+   "camera": "テレビ局の情報カメラ（青森県三沢市）",
+   "lat": 40.68,
+   "lng": 141.37
+  }
+ ],
+ "share": "2026年6月25日朝、岩手県沖の地震で階上町は震度6強。三沢の定点カメラは画面が流れるほど揺れた。"
+}

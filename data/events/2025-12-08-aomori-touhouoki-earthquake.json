@@ -1,0 +1,28 @@
+{
+ "slug": "2025-12-08-aomori-touhouoki-earthquake",
+ "date": "2025-12-08",
+ "title": "青森県東方沖の地震 直後の夜の八戸港",
+ "category": "other",
+ "summary": "気象庁によると、2025年12月8日23時15分ごろ青森県東方沖で地震が発生し、八戸市で最大震度6強を観測した。規模はマグニチュード7.5、深さは約50km。北海道から東北の太平洋沿岸に津波警報・注意報が出され、岩手県の久慈港で64cmなどの津波を観測した。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2512/09a/202512090115.html",
+  "https://www.jma.go.jp/jma/press/2512/09a/kaisetsu202512090115.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "RpNZPyD2Q_o",
+   "channel": "ANNnewsCH",
+   "videoTitle": "青森県三八上北で震度6強(2025年12月8日)",
+   "t": 22,
+   "url": "https://www.youtube.com/watch?v=RpNZPyD2Q_o&t=22s",
+   "what": "地震直後、23時台の八戸港の情報カメラ。岸壁の照明は灯ったままで、暗い水面に明かりが映る。揺れそのものはこの映像には映っていない",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 30575,
+   "camera": "テレビ局の情報カメラ（青森県八戸市・八戸港）",
+   "lat": 40.53,
+   "lng": 141.53
+  }
+ ],
+ "share": "2025年12月8日深夜、青森県東方沖でM7.5、八戸で震度6強。津波警報が出た直後の八戸港の夜。"
+}

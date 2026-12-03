@@ -1,0 +1,29 @@
+{
+ "slug": "2025-07-07-tokara-swarm",
+ "date": "2025-07-07",
+ "title": "トカラ列島の群発地震と悪石島の港",
+ "category": "other",
+ "summary": "トカラ列島近海では2025年6月21日から地震活動が活発になり、気象庁によると7月3日16時13分のM5.5の地震で十島村悪石島が震度6弱となった。7月7日12時02分にもM4.5の地震があり、十島村で震度4を観測した。TBSはこの日、十島村の設置したカメラで悪石島の港を中継していた。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2507/03a/kaisetsu202507031725.pdf",
+  "https://www.jma.go.jp/jma/menu/20250621_tokara_jishin.html",
+  "https://weathernews.jp/news/202507/071202quake/"
+ ],
+ "clips": [
+  {
+   "videoId": "aK7cX5hUObU",
+   "channel": "TBS NEWS DIG Powered by JNN",
+   "videoTitle": "【LIVE】トカラ列島・悪石島の現在の様子　十島村ではきょう震度5弱・きのうは震度5強が2回（2025年7月7日）｜ TBS NEWS DIG",
+   "t": 1619,
+   "url": "https://www.youtube.com/watch?v=aK7cX5hUObU&t=1619s",
+   "what": "崖の下に防波堤がのびる悪石島の港と青い海。12時02分の震度4の地震の時刻だが、プレビューでは画面の揺れは確かめられない",
+   "verified": "calculated",
+   "wasLive": true,
+   "views": 3575,
+   "camera": "十島村のカメラ（鹿児島県十島村悪石島）",
+   "lat": 29.46,
+   "lng": 129.6
+  }
+ ],
+ "share": "2025年夏、地震が続いたトカラ列島。震度4が観測された7月7日昼の悪石島の港を、定点カメラが映していた。"
+}

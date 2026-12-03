@@ -1,0 +1,29 @@
+{
+ "slug": "2026-07-28-kumamoto-earthquake",
+ "date": "2026-07-28",
+ "title": "令和8年熊本地震 人吉の球磨川カメラが揺れる",
+ "category": "other",
+ "summary": "気象庁によると、2026年7月28日16時27分、熊本県熊本地方の深さ16kmでマグニチュード7.1の地震が発生し、宇城市と氷川町で最大震度7を観測した。気象庁はこの地震を含む一連の活動を「令和8年熊本地震」と呼んでいる。発生時、熊本市や人吉市、天草市のテレビ局の情報カメラが揺れを記録した。",
+ "sources": [
+  "https://www.jma.go.jp/jma/press/2607/28a/202607281730.html",
+  "https://www.jma.go.jp/jma/menu/20260728_kumamoto_jishin.html",
+  "https://www.data.jma.go.jp/eqev/data/gaikyo/monthly/202607/202607tokushuu_1_1.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "PaQth0w7vhY",
+   "channel": "日テレNEWS",
+   "videoTitle": "【熊本で震度7】揺れの瞬間　地震発生時のライブカメラ",
+   "t": 38,
+   "url": "https://www.youtube.com/watch?v=PaQth0w7vhY&t=38s",
+   "what": "球磨川に架かる橋を見下ろす人吉市の情報カメラ。画面の時刻16時27分台、橋と河原の位置が上下に大きくずれ続ける（0:38〜0:51）",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 411774,
+   "camera": "テレビ局の情報カメラ（熊本県人吉市・球磨川）",
+   "lat": 32.21,
+   "lng": 130.76
+  }
+ ],
+ "share": "2026年7月28日16時27分、熊本で震度7。人吉の球磨川を映す定点カメラが、揺れで大きくぶれた。"
+}

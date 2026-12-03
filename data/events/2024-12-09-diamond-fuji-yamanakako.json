@@ -1,0 +1,28 @@
+{
+ "slug": "2024-12-09-diamond-fuji-yamanakako",
+ "date": "2024-12-09",
+ "title": "山中湖でダイヤモンド富士",
+ "category": "diamond-fuji",
+ "summary": "山中湖村では10月中旬から2月下旬まで、湖畔のどこかで夕日が富士山頂に沈むダイヤモンド富士が見られます。この日は晴れて、午後3時20分ごろ太陽が山頂に重なる様子が花の都公園から生中継されました。",
+ "sources": [
+  "https://www.mlit.go.jp/tagengo-db/R1-00139.html",
+  "https://www.youtube.com/watch?v=tNCOpQ01sks"
+ ],
+ "clips": [
+  {
+   "videoId": "tNCOpQ01sks",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【絶景ライブ】ダイヤモンド富士 からマジックアワーへ　午後3時20分ごろに太陽が富士山頂に (2024年12月9日)LIVE配信／ 山梨県 富士五湖 ANN|テレ朝",
+   "t": 2800,
+   "url": "https://www.youtube.com/watch?v=tNCOpQ01sks&t=2800s",
+   "what": "望遠で太陽が富士山の稜線に沈み込み始め、0:49:40ごろ引きの画で山頂に光がちょうど重なる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 12001,
+   "camera": "山中湖花の都公園のテレビ朝日カメラ（山梨県山中湖村）",
+   "lat": 35.42,
+   "lng": 138.87
+  }
+ ],
+ "share": "夕日が富士山頂にすっと吸い込まれる瞬間。2024年12月9日、山中湖・花の都公園から。"
+}

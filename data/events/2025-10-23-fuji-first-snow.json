@@ -1,0 +1,42 @@
+{
+ "slug": "2025-10-23-fuji-first-snow",
+ "date": "2025-10-23",
+ "title": "富士山が初冠雪、夕方は幕張でダイヤモンド富士",
+ "category": "fuji",
+ "summary": "甲府地方気象台が富士山の初冠雪を発表。平年より21日遅く、観測史上もっとも遅かった前年より15日早い雪化粧でした。昼は駿河湾の青い海の向こうに白い山頂が見え、夕方には千葉・幕張から太陽が山頂に沈むダイヤモンド富士が見られました。",
+ "sources": [
+  "https://www.jma-net.go.jp/kofu/image/2025/20251023_fujihatukansetu.pdf",
+  "https://weathernews.jp/news/202510/230056/"
+ ],
+ "clips": [
+  {
+   "videoId": "yfPAZsflkDg",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブカメラ富士山】本日初冠雪発表 駿河湾の青い海と冠雪富士／Mt.Fuji Live Camera／2025年10月23日(木)",
+   "t": 26900,
+   "url": "https://www.youtube.com/watch?v=yfPAZsflkDg&t=26900s",
+   "what": "青空と駿河湾の向こうに、山頂が白く雪化粧した富士山",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 21252,
+   "camera": "静岡市さった峠のライブカメラ（静岡市清水区）",
+   "lat": 35.07,
+   "lng": 138.56
+  },
+  {
+   "videoId": "FByqXUY0IhQ",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブカメラ】ダイヤモンド富士 千葉･幕張からの夕日／Mt.Fuji Live Camera／2025年10月23日(木)夕方",
+   "t": 1020,
+   "url": "https://www.youtube.com/watch?v=FByqXUY0IhQ&t=1020s",
+   "what": "雲の帯の下に霞んだ富士山のシルエットが浮かび、その山頂に夕日が沈んでいく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 7217,
+   "camera": "ウェザーニュースのお天気カメラ（千葉市美浜区・幕張）",
+   "lat": 35.65,
+   "lng": 140.04
+  }
+ ],
+ "share": "初冠雪の発表された日、昼は白い山頂、夕方は幕張からダイヤモンド富士。2025年10月23日。"
+}

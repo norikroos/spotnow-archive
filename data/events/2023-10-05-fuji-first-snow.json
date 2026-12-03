@@ -1,0 +1,25 @@
+{
+ "slug": "2023-10-05-fuji-first-snow",
+ "date": "2023-10-05",
+ "title": "富士山が初冠雪（2023年）",
+ "category": "fuji",
+ "summary": "甲府地方気象台が富士山の初冠雪を観測。平年（10月2日）より3日遅く、前年より5日遅い雪化粧でした。富士五湖のライブカメラには、山頂部だけがうっすら白くなった姿が映っています。",
+ "sources": [
+  "https://www.data.jma.go.jp/kofu/image/2023/20231005_fujihatukansetu.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "8dtSGCBSIpw",
+   "channel": "【KTV】ケーブルテレビ河口湖",
+   "videoTitle": "【LIVE】2023.10.05 富士山初冠雪ライブ配信　河口湖、山中湖、西湖、精進湖、本栖湖　富士山ライブカメラ",
+   "t": 910,
+   "url": "https://www.youtube.com/watch?v=8dtSGCBSIpw&t=910s",
+   "what": "富士五湖のカメラを並べた画面で、大写しの富士山の山頂部にうっすら雪が載っている（朝8時台）",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 2238,
+   "camera": "ケーブルテレビ河口湖のライブカメラ（河口湖・山中湖・西湖・精進湖・本栖湖）"
+  }
+ ],
+ "share": "2023年10月5日、富士山の初冠雪。山頂だけ白くなった最初の雪化粧を富士五湖のカメラで。"
+}

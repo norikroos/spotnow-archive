@@ -1,0 +1,42 @@
+{
+ "slug": "2025-01-01-first-sunrise",
+ "date": "2025-01-01",
+ "title": "2025年の初日の出",
+ "category": "sunrise",
+ "summary": "2025年の元日は冬型の気圧配置で太平洋側が晴れ、静岡・山梨では紺碧の空に富士山が映えました。精進湖では富士山の左の稜線から、犬吠埼では水平線の雲の上から初日の出が昇りました。",
+ "sources": [
+  "https://weathernews.jp/news/202501/010065/",
+  "https://weathernews.jp/news/202501/010075/"
+ ],
+ "clips": [
+  {
+   "videoId": "Hw3mKDCNxBo",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【初日の出ライブカメラ2025】富士山 精進湖 山梨県富士河口湖町／日の出時刻 6時54分／1月1日(水)5:30〜",
+   "t": 3980,
+   "url": "https://www.youtube.com/watch?v=Hw3mKDCNxBo&t=3980s",
+   "what": "影絵のような富士山の左の稜線から太陽が顔を出し、湖面に光の筋が伸びる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 211330,
+   "camera": "ウェザーニュースのライブカメラ（山梨県富士河口湖町・精進湖）",
+   "lat": 35.47,
+   "lng": 138.6
+  },
+  {
+   "videoId": "MZ80ctfAn24",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【初日の出ライブカメラ2025】犬吠埼 千葉県銚子市／日の出時刻 6時46分／1月1日(水)5:00〜 #日本一早い日の出",
+   "t": 6500,
+   "url": "https://www.youtube.com/watch?v=MZ80ctfAn24&t=6500s",
+   "what": "水平線の雲の帯の上に、赤い太陽が昇ってくる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 166919,
+   "camera": "ウェザーニュースのライブカメラ（千葉県銚子市・犬吠埼）",
+   "lat": 35.71,
+   "lng": 140.87
+  }
+ ],
+ "share": "2025年の初日の出を、精進湖の富士山と犬吠埼の海から。どちらも晴れた元日の朝。"
+}

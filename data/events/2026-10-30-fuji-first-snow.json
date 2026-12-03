@@ -1,0 +1,26 @@
+{
+ "slug": "2026-10-30-fuji-first-snow",
+ "date": "2026-10-30",
+ "title": "富士山が初冠雪（新しい観測方法で初）",
+ "category": "fuji",
+ "summary": "気象庁が富士山の初冠雪を発表。この冬から甲府からの目視観測をやめ、アメダス・気象レーダー・ひまわりなどによる「解析積雪深」で記録する方法に変わり、新方式での初めての発表になりました。富士山は一日中雲に隠れがちでしたが、雲の下に白い山肌がのぞきました。",
+ "sources": [
+  "https://weathernews.jp/news/202610/300081/",
+  "https://www.data.jma.go.jp/kofu/image/chousa/hatsukansetsu2026.pdf"
+ ],
+ "clips": [
+  {
+   "videoId": "YEd2QZYO_hQ",
+   "channel": "【KTV】ケーブルテレビ河口湖",
+   "videoTitle": "【2026年10月30日】富士山初冠雪",
+   "t": 600,
+   "url": "https://www.youtube.com/watch?v=YEd2QZYO_hQ&t=600s",
+   "what": "4地点のカメラを並べた画面で、山中湖・御殿場側の雲の切れ間に雪で白くなった山肌が見える",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 4433,
+   "camera": "ケーブルテレビ河口湖のライブカメラ（河口湖・富士ヶ嶺・山中湖・御殿場）"
+  }
+ ],
+ "share": "目視をやめた最初の初冠雪。2026年10月30日、雲の下に白い山肌がのぞいた朝。"
+}

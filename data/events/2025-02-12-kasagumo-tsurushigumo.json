@@ -1,0 +1,27 @@
+{
+ "slug": "2025-02-12-kasagumo-tsurushigumo",
+ "date": "2025-02-12",
+ "title": "富士山に笠雲とつるし雲",
+ "category": "fuji",
+ "summary": "上空の気圧の谷が近づき、強い西風と湿った空気で富士山の山頂に笠雲、周りにつるし雲が現れました。「つるし雲が出ると天気は下り坂」という言い伝えどおり、午後から雲が増えていきました。",
+ "sources": [
+  "https://weathernews.jp/news/202502/120115/"
+ ],
+ "clips": [
+  {
+   "videoId": "GtsrR8ttG5A",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【#富士山ライブカメラ 】笠雲・つるし雲／天気下り坂と強風／Mt.Fuji Live Camera／2025年2月12日(水) #富士山",
+   "t": 600,
+   "url": "https://www.youtube.com/watch?v=GtsrR8ttG5A&t=600s",
+   "what": "須走のカメラで富士山頂に笠雲がかぶり、0:11:40ごろ河口湖側のカメラにはレンズ形のつるし雲が浮かぶ",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 11070,
+   "camera": "ウェザーニュースのお天気カメラ（静岡県小山町須走ほか）",
+   "lat": 35.36,
+   "lng": 138.83
+  }
+ ],
+ "share": "富士山が帽子をかぶった日。2025年2月12日、笠雲とつるし雲は天気が崩れる合図。"
+}

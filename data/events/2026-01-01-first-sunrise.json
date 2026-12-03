@@ -1,0 +1,53 @@
+{
+ "slug": "2026-01-01-first-sunrise",
+ "date": "2026-01-01",
+ "title": "2026年の初日の出",
+ "category": "sunrise",
+ "summary": "2026年の元日は関東で雲が多めだったものの、富士山周辺など内陸では雲が少なく、山の稜線から昇る初日の出が見られました。精進湖の湖畔、雲海の上空、東京・池袋の高層ビルから初日の出が生中継されました。",
+ "sources": [
+  "https://weathernews.jp/news/202601/010056/"
+ ],
+ "clips": [
+  {
+   "videoId": "4HkCHFdrcGM",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【LiVE】初日の出＆富士山ライブカメラ 2026年 新春／山梨県富士河口湖町精進湖 #初日の出 #元旦",
+   "t": 4300,
+   "url": "https://www.youtube.com/watch?v=4HkCHFdrcGM&t=4300s",
+   "what": "逆さ富士の左の稜線から太陽が昇り、湖面に光の道ができる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 207092,
+   "camera": "ウェザーニュースのライブカメラ（山梨県富士河口湖町・精進湖）",
+   "lat": 35.47,
+   "lng": 138.6
+  },
+  {
+   "videoId": "FzaA8_pOWfc",
+   "channel": "ANNnewsCH",
+   "videoTitle": "【ライブ】2026年 初日の出🌄 空撮｜富士山と雲海【LIVE】(1月1日) ANN/テレ朝",
+   "t": 690,
+   "url": "https://www.youtube.com/watch?v=FzaA8_pOWfc&t=690s",
+   "what": "雲海の上に太陽が顔を出し、0:18ごろヘリの位置が合って太陽が富士山頂に重なる",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 225648,
+   "camera": "テレビ朝日のヘリコプター空撮（富士山上空）"
+  },
+  {
+   "videoId": "0y1hcW6PxoA",
+   "channel": "tenki.jp",
+   "videoTitle": "【初日の出2026】東京・池袋(サンシャイン60)から 初日の出をお届け【LIVE・アーカイブ】",
+   "t": 2340,
+   "url": "https://www.youtube.com/watch?v=0y1hcW6PxoA&t=2340s",
+   "what": "厚い雲の下、都心の地平線近くで赤い太陽が一瞬のぞく",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 3592,
+   "camera": "日本気象協会のオフィスのカメラ（東京・池袋サンシャイン60）",
+   "lat": 35.729,
+   "lng": 139.718
+  }
+ ],
+ "share": "2026年の初日の出を、精進湖、雲海の上、池袋から。富士山の稜線から昇る元日の太陽。"
+}

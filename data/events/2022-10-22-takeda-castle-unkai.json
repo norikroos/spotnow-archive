@@ -1,0 +1,28 @@
+{
+ "slug": "2022-10-22-takeda-castle-unkai",
+ "date": "2022-10-22",
+ "title": "竹田城跡に雲海",
+ "category": "other",
+ "summary": "2022年10月22日の朝、兵庫県朝来市の竹田城跡が雲海に囲まれた。いくつもの気象条件が重ならないと出ない雲海で、城跡に置かれた24時間配信のライブカメラが、霧が晴れて雲の海が現れ、やがて消えるまでをとらえていた。",
+ "sources": [
+  "https://www.youtube.com/watch?v=4foWNfpVIII",
+  "https://www.city.asago.hyogo.jp/takeda/"
+ ],
+ "clips": [
+  {
+   "videoId": "4foWNfpVIII",
+   "channel": "MBS NEWS",
+   "videoTitle": "【倍速で見る】「天空の城」竹田城跡のライブカメラがとらえた雲海(2022年10月22日撮影)",
+   "t": 10,
+   "url": "https://www.youtube.com/watch?v=4foWNfpVIII&t=10s",
+   "what": "城跡の石垣を見下ろすカメラの早回し。白い霧の中から11秒ごろ視界が開け、12〜28秒ごろ谷を埋める雲海の向こうに青空と山並みが現れ、30秒過ぎに雲が消えて町が見えてくる",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 12973,
+   "camera": "竹田城跡のライブカメラ（兵庫県朝来市）",
+   "lat": 35.3003,
+   "lng": 134.8289
+  }
+ ],
+ "share": "2022年10月22日の朝、竹田城跡のライブカメラ。霧が晴れると、谷いっぱいの雲海に石垣が浮かんだ。"
+}

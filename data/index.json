@@ -1,5 +1,5 @@
 {
- "count": 130,
+ "count": 132,
  "events": [
   {
    "slug": "2026-11-30-happoen-red-garden",
@@ -79,6 +79,22 @@
    "title": "第98回大曲の花火、大会提供花火",
    "category": "fireworks",
    "share": "2026年の大曲の花火。視界の端から端まで埋め尽くす大会提供花火のクライマックス。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-08-23-ibaraki-nanbu-earthquake",
+   "date": "2026-08-23",
+   "title": "茨城県南部で震度5弱",
+   "category": "other",
+   "share": "2026年8月23日午前2時、茨城県南部の地震で足立区も震度5弱。真夜中の路地を映す定点カメラが左右に大きく揺れた。",
+   "clips": 1
+  },
+  {
+   "slug": "2026-08-23-urakawa-oki-earthquake",
+   "date": "2026-08-23",
+   "title": "浦河沖の地震で北海道震度4",
+   "category": "other",
+   "share": "2026年8月23日夜、浦河沖でM6.0。震度4の広尾町で、夜の港町を映すカメラが明かりごと揺れた。",
    "clips": 1
   },
   {

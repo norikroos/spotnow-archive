@@ -99,6 +99,33 @@
    "result": "found",
    "checkedAt": "2026-12-04",
    "note": "記録済み data/events/2026-11-08-aichi-earthquake.json"
+  },
+  {
+   "eqid": "20260823224454",
+   "time": "2026-08-23T22:44:54+09:00",
+   "epicenter": "浦河沖",
+   "maxInt": "4",
+   "result": "found",
+   "checkedAt": "2026-12-07",
+   "note": "記録済み data/events/2026-08-23-urakawa-oki-earthquake.json"
+  },
+  {
+   "eqid": "20260823020040",
+   "time": "2026-08-23T02:00:40+09:00",
+   "epicenter": "茨城県南部",
+   "maxInt": "5-",
+   "result": "found",
+   "checkedAt": "2026-12-07",
+   "note": "記録済み data/events/2026-08-23-ibaraki-nanbu-earthquake.json"
+  },
+  {
+   "eqid": "20260817063717",
+   "time": "2026-08-17T06:37:17+09:00",
+   "epicenter": "福岡県福岡地方",
+   "maxInt": "4",
+   "result": "none",
+   "checkedAt": "2026-12-07",
+   "note": "震度4は糸島市のみ。報道は地図の速報だけで、発生時刻の定点カメラ映像が見つからない"
   }
  ]
 }

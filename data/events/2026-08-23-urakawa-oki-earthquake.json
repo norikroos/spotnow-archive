@@ -1,0 +1,28 @@
+{
+ "slug": "2026-08-23-urakawa-oki-earthquake",
+ "date": "2026-08-23",
+ "title": "浦河沖の地震で北海道震度4",
+ "category": "other",
+ "summary": "気象庁によると、2026年8月23日22時44分ごろ浦河沖で深さ41km、マグニチュード6.0の地震があり、函館市・浦河町・広尾町などで最大震度4を観測した。震度4だった広尾町の夜の港町を映す情報カメラが、明かりごと上下に揺れていた。",
+ "sources": [
+  "https://www.data.jma.go.jp/eqdb/data/shindo/#20260823224454",
+  "https://news.ntv.co.jp/n/stv/category/society/stef7be0acbd4345c6b693a5fca28d58e8"
+ ],
+ "clips": [
+  {
+   "videoId": "adKcV3q9NGc",
+   "channel": "STVニュース北海道",
+   "videoTitle": "北海道で最大震度４の地震　情報カメラが大きく揺れる　震源は浦河沖…津波はなし　けが人や被害なし",
+   "t": 0,
+   "url": "https://www.youtube.com/watch?v=adKcV3q9NGc&t=0s",
+   "what": "広尾町の夜の港町を見下ろす情報カメラ。画面の時刻22時45分13秒から20秒ごろ、街灯と港の明かりが上下にずれて揺れる（0分26秒からは浦河の港のカメラ）",
+   "verified": "storyboard",
+   "wasLive": false,
+   "views": 10694,
+   "camera": "テレビ局の情報カメラ（北海道広尾町）",
+   "lat": 42.29,
+   "lng": 143.32
+  }
+ ],
+ "share": "2026年8月23日夜、浦河沖でM6.0。震度4の広尾町で、夜の港町を映すカメラが明かりごと揺れた。"
+}

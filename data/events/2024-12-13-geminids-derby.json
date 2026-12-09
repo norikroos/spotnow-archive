@@ -1,0 +1,25 @@
+{
+ "slug": "2024-12-13-geminids-derby",
+ "date": "2024-12-13",
+ "title": "満月前夜のふたご座流星群、6地点で数を比べた夜",
+ "category": "meteor",
+ "summary": "2024年のふたご座流星群は12月14日10時ごろが極大だったが、15日が満月でほぼ一晩中月明かりがある悪条件だった。極大前夜、北海道から宮崎まで6か所の星空カメラを並べ、21時から22時30分に映った流れ星の数を比べた。",
+ "sources": [
+  "https://www.nao.ac.jp/astro/sky/2024/12-topics03.html",
+  "https://www.youtube.com/watch?v=rh2WYkFWGeY"
+ ],
+ "clips": [
+  {
+   "videoId": "rh2WYkFWGeY",
+   "channel": "ウェザーニュース",
+   "videoTitle": "【ライブ】ふたご座流星群2024 中継＆解説特別番組 12月13日(金)21時〜／Geminid Meteor Shower／山岸愛梨・青原桃香",
+   "t": 6650,
+   "url": "https://www.youtube.com/watch?v=rh2WYkFWGeY&t=6650s",
+   "what": "22時45分ごろからの結果発表。星空の中継に順位が重なり、6位の埼玉・秩父が0個、阿南5個、釧路7個、宮崎・たちばな10個、十勝22個と上がって、1位は福島県・星の村の28個",
+   "verified": "storyboard",
+   "wasLive": true,
+   "views": 294512
+  }
+ ],
+ "share": "満月前夜でも福島の空には28個。2024年12月13日、ふたご座流星群を6か所のカメラで数え比べた夜。"
+}

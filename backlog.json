@@ -30,7 +30,8 @@
   },
   {
    "q": "2024-12-14 ふたご座流星群 ライブ配信",
-   "status": "todo"
+   "status": "done",
+   "note": "data/events/2024-12-13-geminids-derby.json に記録"
   },
   {
    "q": "2025-12-14 ふたご座流星群 ライブ配信",

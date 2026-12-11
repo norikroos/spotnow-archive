@@ -18,7 +18,8 @@
   },
   {
    "q": "2022-11-08 皆既月食 天王星食 ライブ配信",
-   "status": "todo"
+   "status": "done",
+   "note": "記録済み data/events/2022-11-08-total-lunar-eclipse-uranus.json（重複）"
   },
   {
    "q": "2023-04-20 部分日食 ライブ",
